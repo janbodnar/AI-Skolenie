@@ -65,6 +65,34 @@ Prompts for `eshop_sales_2025.csv`
 2. Vytvor zmenšené kópie.
 
 
+## No-code 
+
+Vytvor aplikácia v jazyku Python a knižnici tkinter
+
+- jednoduchý prehliadač jedného obrázku
+- komplexnejší image browser
+- jednoduchý text editor
+- vyhľadávač veľkých súborov
+- kalkulačka (základné operácie, história výpočtov)
+- prevodník jednotiek (dĺžka, hmotnosť, teplota, mena)
+- stopky a minútka (odpočítavanie so zvukovým upozornením)
+- generátor hesiel (dĺžka, typy znakov, kopírovanie do schránky)
+- zoznam úloh (pridanie, odškrtnutie, uloženie do súboru)
+- poznámkový blok s kategóriami (ukladanie do SQLite)
+- prehrávač hudby (zoznam skladieb z priečinka, play/pause/ďalšia)
+- analyzátor textu (počet slov, najčastejšie slová, dĺžka viet)
+- čítačka kníh (otvorenie .txt knihy, stránkovanie, záložky)
+- prehliadač PDF súborov (zoznam PDF, náhľad textu, metadáta)
+- hromadné premenovanie súborov (prefix, číslovanie, náhľad zmien)
+- vyhľadávač duplicitných súborov (porovnanie podľa hashu)
+- zmenšovač obrázkov (hromadná zmena veľkosti a formátu)
+- prehliadač CSV súborov (tabuľka, triedenie, filtrovanie)
+- kreslenie (plátno, farby, hrúbka čiary, uloženie obrázka)
+- hra had alebo piškvorky
+- kvíz (otázky zo súboru JSON, skóre na konci)
+- monitor systému (CPU, RAM, disk, priebežná aktualizácia)
+
+
 ## Sentiment analýza
 
 Sprav sentiment analýzu filmov, súbor `film-reviews.csv`
