@@ -1,281 +1,192 @@
-#  Transformácia trhu práce: úspechy a pády automatizácie  
+# Transformácia trhu práce: úspechy a pády automatizácie  
 
-Zatiaľ čo predchádzajúce kapitoly mapovali technický a finančný vzostup  
-Mistral AI, jedna z najdôležitejších otázok, ktorá dnes rezonuje celou  
-spoločnosťou, znie: **Čo sa deje s ľuďmi, ktorých prácu AI nahrádza?**  
+Predchádzajúce kapitoly mapovali technický a finančný vzostup Mistral AI.  
+Teraz sa pozrieme na otázku, ktorá rezonuje celou spoločnosťou: **Čo sa deje s  
+ľuďmi, ktorých prácu AI nahrádza?**  
 
-Odpoveď nie je ani zďaleka jednoznačná. Skúsenosti firiem, ktoré sa  
-vrhli do automatizácie s nadšením, prinášajú fascinujúcu mozaiku  
-úspechov, zlyhaní a predovšetkým poučení, ktoré menia spôsob, akým  
-svet podnikania rozmýšľa o vzťahu medzi človekom a strojom.  
+Odpoveď nie je jednoznačná. Skúsenosti firiem tvoria mozaiku úspechov, zlyhaní  
+a poučení, ktoré menia pohľad na vzťah človeka a stroja.  
 
 
-### Meta (Facebook): Megaprojekt, ktorý stroskotal na realite  
+### Meta: Megaprojekt, ktorý stroskotal na realite  
 
-Snáď najdramatickejším prípadom je **Meta**, materská spoločnosť  
-Facebooku a Instagramu. Generálny riaditeľ Mark Zuckerberg mal v roku  
-2026 ambiciózny plán s kódovým označením **„Project OT“** (Organization  
-Transformation). Vízia počítala s „AI-native“  
-budúcnosťou, v ktorej by umelá inteligencia prevzala väčšinu dennej  
-práce tisícov zamestnancov a ľudia by dohliadali na virtuálnych  
-pracovníkov v menších, „talentovo hustých“ tímoch.  
+Začiatkom roka 2026 spustil Mark Zuckerberg plán **„Project OT“**  
+(Organization Transformation). Cieľom bola „AI-native“ firma: AI agenty  
+preberú dennú prácu a menšie tímy ľudí na ne dohliadajú.  
 
-V rámci scenárov sa počítalo so znížením mnohých tímov až o **60  
-percent**. Prvá vlna prepúšťania mala prísť v máji,  
-druhá v novembri 2026.  
+Scenáre počítali so zmenšením niektorých tímov až o **60 %**. Prepúšťanie malo  
+prísť v dvoch vlnách – v máji a v novembri 2026.  
 
-Len niekoľko hodín pred prvou vlnou však Zuckerberg **cúvol**.  
-Meta síce prepustila 10 % svojich zamestnancov (približne 8 000 ľudí)  
-a uzavrela ďalších 6 000 otvorených pozícií,  
-ale druhá vlna sa už neuskutočnila. Dôvody boli dva. Po prvé,  
-zamestnanci sa búrili – vnímali to ako snahu nahradiť ich strojmi.  
-Po druhé, interné dáta naznačovali, že autonómne AI „agenty“  
-v centre stratégie **nedosahovali očakávané zlepšenie produktivity**.  
+Pár hodín pred prvou vlnou Zuckerberg druhú vlnu **zrušil**. Meta 20. mája  
+prepustila asi 10 % ľudí (cca 8 000), zrušila 6 000 voľných pozícií a 7 000  
+ľudí presunula do AI tímov. Novembrová vlna sa už nekonala.  
 
-Meta napriek tomu pokračovala v prepúšťaní motivovanom AI. V októbri  
-2025 prepustila 600 zamestnancov v AI divízii a o necelých 48 hodín  
-neskôr ďalších vyše 100 ľudí z tímov pre ochranu súkromia a rizík,  
-pričom tieto úlohy preberala práve AI. Kritici  
-vo vnútri firmy varovali, že automatizované systémy môžu prehliadnuť  
-jemné nuansy v oblasti ochrany súkromia. Zuckerbergov plán  
-na nahradenie ľudí AI sa tak ukázal ako **príliš ambiciózny a predčasný**.  
+Dôvody boli dva: odpor zamestnancov a interné dáta. AI agenty síce písali  
+oveľa viac kódu, no nových funkcií pribudlo len málo.  
+
+V júli 2026 podalo 26 zamestnancov žalobu na súde v Oaklande. Tvrdia, že AI  
+hodnotenia a sledovanie aktivity neprimerane zasiahli ľudí na zdravotnej či  
+rodičovskej dovolenke. Meta to odmieta – o prepúšťaní vraj rozhodujú ľudia,  
+nie AI.  
 
 
-### GymBeam: Slovenský príklad efektivity bez zbytočných bolestí  
+### GymBeam: Efektivita bez zbytočných bolestí  
 
-Na opačnom konci spektra stojí slovenský e-commerce predajca športovej  
-výživy **GymBeam**. Jeho príbeh je ukážkou, že AI nemusí znamenať  
-drastické prepúšťanie, ale **inteligentnú optimalizáciu**.  
+Pôvodom slovenský predajca športovej výživy **GymBeam** (od roku 2026 so  
+sídlom vo Viedni) ukazuje, že AI nemusí znamenať drastické prepúšťanie.  
 
-GymBeam v roku 2025 znížil počet zamestnancov o 8 % – zo 703 na 650.  
-Zároveň však zaznamenal **24-percentný nárast tržieb** a spracoval  
-rekordných 5,14 milióna objednávok. Tržby na jedného  
-zamestnanca vzrástli o 33 %. Ako to dokázal?  
+V roku 2025 znížil počet ľudí o 8 % (zo 703 na 650). Tržby mu pritom vzrástli  
+o **24 %** a tržby na zamestnanca o 33 %.  
 
-- **Zákaznícka podpora:** AI chatbot dnes autonómne rieši približne  
-  10 % všetkých požiadaviek a v ďalších 15 % prípadov pripravuje  
-  podklady pre ľudských operátorov.  
-- **Marketing a kreatíva:** Generatívna AI na tvorbu produktových  
-  obrázkov a popisov znížila produkčné náklady o **68 %**.  
-- **Prekladatelia:** Zakladateľ Dalibor Cicman otvorene priznal, že  
-  firma sa musela rozlúčiť so **42 prekladateľmi**.  
-  Zároveň však vznikli desiatky nových pracovných miest pre softvérových  
-  inžinierov pracujúcich na autonómnych agentoch.  
+- **Zákaznícka podpora:** chatbot sám vyrieši asi 10 % požiadaviek a pri  
+  ďalších 15 % pripraví podklady pre operátorov.  
+- **Marketing:** generatívna AI znížila náklady na produktové obrázky a popisy  
+  o **68 %**.  
+- **Preklady:** firma sa rozlúčila so **42 prekladateľmi**, no vznikli nové  
+  miesta pre inžinierov AI agentov.  
 
-Kľúčový rozdiel oproti Mete? GymBeam nenahrádzal ľudí strojmi  
-plošne. Automatizoval **konkrétne, opakujúce sa úlohy**, zatiaľ čo  
-ľudí presúval na kreatívnejšie a strategickejšie pozície. Ako povedal  
-Cicman: *„Nie každý sa dokáže transformovať.“* – no tí,  
-ktorí áno, prinášajú firme oveľa vyššiu hodnotu.  
+Kľúč: GymBeam automatizoval **konkrétne rutinné úlohy**, nie celé tímy. Ako  
+hovorí zakladateľ Dalibor Cicman: *„Nie každý sa dokáže transformovať.“*  
 
 
-### McDonald's: Príbeh o tom, ako AI neporozumela objednávke  
+### McDonald's: AI, ktorá nerozumela objednávke  
 
-Fastfoodový gigant **McDonald's** je varovným príkladom, že AI nie je  
-vždy pripravená na reálny svet.  
+V rokoch 2021 – 2024 testoval **McDonald's** s IBM hlasové objednávky v  
+drive-thru vo vyše 100 reštauráciách. AI si plietla jedlá, nerozumela  
+prízvukom a virálne videá chýb test ukončili.  
 
-Už v roku 2021 spustila reťazec s IBM pilotný program na automatizáciu  
-objednávok v Drive-Thru vo vyše 100 reštauráciách v USA.  
-Systém však robil **množstvo chýb** – zákazníci dostávali nesprávne  
-jedlá, AI nerozumela prízvukom a nedokázala zvládať neštandardné  
-požiadavky. V roku 2024 McDonald's experiment **ukončil**.  
+V júni 2026 prišiel druhý pokus: platforma **ArchIQ** od Googlu (prezývka  
+„Archy“), zatiaľ v piatich pobočkách v USA. Okrem objednávok má pomáhať aj  
+manažérom s chodom reštaurácie.  
 
-V roku 2026 sa o to pokúsil znovu – tentoraz s Googlem ako technologickým  
-partnerom a projektom s názvom **ArchIQ**. Zatiaľ ide len o päť  
-pobočiek, no cieľ je jasný: zákazník si objedná cez AI asistenta a vyzdvihne  
-jedlo bez kontaktu s človekom.  
-
-Napriek týmto experimentom vedenie McDonald's opakovane zdôrazňuje,  
-že **nemá plány** nahradiť svojich zamestnancov robotmi či AI.  
-Ako povedal Brad McMullen, chief restaurant officer: *„Ľudia zostanú  
-v centre našich reštaurácií ešte mnoho rokov.“* Dôvod je  
-prostý – AI jednoducho **nedokáže nahradiť ľudský úsudok, flexibilitu  
-a empatiu**, ktoré sú v pohostinstve kľúčové.  
+Vedenie pritom opakuje, že ľudí nahradiť **neplánuje** – v pohostinstve  
+rozhoduje úsudok, flexibilita a empatia.  
 
 
-### Ďalšie príklady: Klarna, Ford a banky, ktoré cúvli  
+### Klarna, Ford a banky, ktoré cúvli  
 
-Príbehov firiem, ktoré nahradili ľudí AI a následne to oľutovali,  
-pribúda.  
+**Klarna** tvrdila, že jej chatbot robí prácu **700 agentov**. Zákazníci sa  
+však sťažovali na strojové odpovede a nemožnosť dovolať sa človeku. Firma  
+začala znovu prijímať ľudí a živú podporu CEO nazval „VIP“ službou.  
 
-**Klarna**, švédska platobná aplikácia, bola jedným z najväčších  
-zástancov nahrádzania zamestnancov AI. Jej chatbot zvládal  
-prácu ekvivalentnú **700 ľudským agentom** a šetril firme 10 miliónov  
-dolárov ročne. Zákazníci sa však sťažovali na **rigidné  
-odpovede**, neschopnosť riešiť zložité prípady (napríklad podvody)  
-a nemožnosť dovolať sa k živému človeku. Klarna nakoniec  
-**začala znovu prijímať ľudských operátorov**.  
+**Ford** sa pri kontrole kvality príliš spoľahol na AI – systémy neodhalili  
+dosť chýb. Za tri roky preto prijal, vrátil či povýšil **350 skúsených  
+inžinierov**, ktorí školia mladších kolegov aj AI nástroje.  
 
-**Ford** sa pokúsil nahradiť inžinierov zodpovedných za kontrolu kvality  
-systémami s umelou inteligenciou. Výsledok? **Chybný produkt** a strata  
-v rádoch miliárd dolárov. AI nedokázala identifikovať  
-zložité výrobné chyby. Ford musel **znovu prijať 350  
-skúsených inžinierov**. Charles Poon, viceprezident  
-pre softvérové inžinierstvo, priznal: *„Mylne sme si mysleli, že  
-zavedením umelej inteligencie a nasýtením systémov dizajnovými  
-požiadavkami automaticky získame vysokokvalitný produkt.“*  
+Viceprezident Charles Poon priznal: firma mylne verila, že stačí AI „nakŕmiť“  
+dizajnovými požiadavkami a kvalita príde sama.  
 
-**Commonwealth Bank of Australia** zrušila vyše 40 pracovných miest  
-v zákazníckom servise v prospech AI hlasového systému. Technológia  
-však **nezvládla nápor** a počet sťažností explodoval. Banka musela  
-**svoje rozhodnutie odvolať**.  
-
-Podľa prieskumu organizačnej platformy Orgvue **55 % firiem**, ktoré  
-prepúšťali kvôli AI, svoje rozhodnutie **oľutovalo**.  
-Iný prieskum medzi 600 manažérmi ukázal, že **91 %** z nich verí,  
-že AI nesplnila sľuby, a viac ako polovica musela prepustených ľudí  
-**do šiestich mesiacov znova prijať**.  
+**Commonwealth Bank of Australia** nahradila vyše 40 operátorov hlasovým AI  
+systémom. Sťažnosti prudko vzrástli a banka rozhodnutie **odvolala**.  
 
 
-### Duolingo: Keď „AI-first“ narazilo na vlastných používateľov  
+### Duolingo: Keď „AI-first“ narazilo na používateľov  
 
-Iný typ prípadu predstavuje jazyková aplikácia **Duolingo**. V apríli  
-2025 rozposlal spoluzakladateľ a CEO Luis von Ahn celofiremný e-mail,  
-v ktorom oznámil, že firma sa stáva **„AI-first“** – postupne prestane  
-využívať kontraktorov na prácu, ktorú zvládne AI, a používanie AI sa  
-malo stať súčasťou hodnotenia výkonu zamestnancov. Krok nadviazal na  
-už prebehnuté prepustenie 10 % pracovnej sily a von Ahn na podcaste  
-dokonca vyhlásil, že AI je lepší učiteľ ako človek.  
+V apríli 2025 vyhlásil CEO Luis von Ahn firmu za **„AI-first“**: menej  
+externistov a používanie AI ako súčasť hodnotenia výkonu. Používatelia  
+odpovedali rušením predplatného a vlnou kritiky.  
 
-Reakcia bola búrlivá – dlhoroční používatelia hromadne rušili odber  
-aplikácie a na sociálnych sieťach sa strhla vlna kritiky. O rok  
-neskôr, v máji 2026, von Ahn na podcaste Rapid Response priznal, že  
-firma pravidlo o hodnotení zamestnancov podľa používania AI  
-**stiahla** – ľudia sa totiž pýtali, či majú AI používať naozaj  
-zmysluplne, alebo len „pre AI samotnú“. Zdôraznil pritom, že Duolingo  
-za 17 rokov svojej existencie nikdy neprepustilo žiadneho zamestnanca  
-na plný úväzok a že počet zamestnancov v roku vydania „AI-first“  
-memoranda dokonca rástol. Zaujímavé je, že firmu to napriek internej  
-korekcii nezachránilo pred imidžovým poškodením – akcie klesli  
-výrazne od vrcholu z mája 2025.  
+V máji 2026 von Ahn priznal, že hodnotenie podľa používania AI **stiahli**.  
+Ľudia nevedeli, či ju majú používať zmysluplne, alebo len „pre AI samotnú“.  
+Zdôraznil, že Duolingo nikdy neprepustilo zamestnanca na plný úväzok.  
 
-Poučenie: nie každý „AI-first“ krok znamená masové prepúšťanie, ale aj  
-samotná **komunikácia** o nahrádzaní ľudí dokáže poškodiť dôveru  
-zákazníkov aj zamestnancov rovnako silno ako reálne prepúšťanie.  
+Imidž to nezachránilo. Akcie sú asi o **80 % pod vrcholom** – aj pre obavy, že  
+AI zlacní učenie jazykov.  
+
+Poučenie: aj samotná **komunikácia** o nahrádzaní ľudí dokáže poškodiť dôveru  
+rovnako ako reálne prepúšťanie.  
 
 
-### Block (Jack Dorsey): Menší tím ako model budúcnosti  
+### Block: Menší tím ako model budúcnosti  
 
-Vo februári 2026 prepustila platobná firma **Block** (spoluzaložená  
-Jackom Dorseym) približne 4-tisíc z vyše 10-tisíc zamestnancov –  
-zhruba **40 % pracovnej sily**. Dorsey to v liste akcionárom spojil  
-priamo s AI, keď napísal, že výrazne menší tím používajúci nástroje,  
-ktoré firma buduje, dokáže urobiť viac a lepšie. Ide o jeden  
-z najotvorenejšie priznaných prípadov, kde sa AI stala oficiálnym  
-dôvodom škrtov, nie iba sprievodným vysvetlením.  
+Vo februári 2026 oznámil **Block** (Square, Cash App) prepustenie vyše 4 000  
+ľudí – zo 10 000 na necelých 6 000. Jack Dorsey to otvorene spojil s AI: menší  
+tím s AI nástrojmi vraj urobí viac a lepšie.  
+
+Firma pritom nebola v problémoch a zisk rástol. Analytici sa však pýtajú, či  
+ide o skutočnú transformáciu, alebo o pohodlné zdôvodnenie škrtov.  
 
 
 ### Atlassian: Menia sa zručnosti, nie len počty  
 
-Výrobca nástrojov pre projektový manažment **Atlassian** zrušil na  
-začiatku roka 2026 približne 1 600 pozícií (asi desatinu globálnej  
-pracovnej sily). Spoluzakladateľ Mike Cannon-Brookes to zdôvodnil tým,  
-že AI mení nielen to, aké zručnosti firma potrebuje, ale aj celkový  
-počet pozícií v niektorých oblastiach. Tento prípad je zaujímavý tým,  
-že nejde o jednorazovú „AI korekciu“, ale o priznanie štrukturálnej  
-zmeny dopytu po zručnostiach.  
+**Atlassian** zrušil začiatkom roka 2026 asi 1 600 pozícií (cca 10 %). Mike  
+Cannon-Brookes vysvetlil, že AI mení, aké zručnosti firma potrebuje aj koľko  
+ľudí v niektorých oblastiach. Nejde o jednorazovú korekciu, ale o štrukturálnu  
+zmenu.  
 
 
-### IBM: Od automatizácie HR späť k junior náboru  
+### IBM: Od automatizácie HR späť k juniorom  
 
-**IBM** patrí medzi firmy, ktoré zašli v automatizácii najďalej –  
-a zároveň medzi tie, čo si to najrýchlejšie priznali. Nahradila  
-umelou inteligenciou vyše 90 percent rutinnej personálnej (HR) agendy,  
-no pri zvyšných prípadoch narazila na limity systému a dnes  
-trojnásobne naberá juniorných zamestnancov. Firma zároveň plánuje  
-počas roka 2026 výrazne rozšíriť nábor na juniorských pozíciách v USA.  
-Personálna riaditeľka Nickle LaMoreaux upozornila, že ak firmy  
-prestanú prijímať mladých ľudí, o pár rokov im budú chýbať skúsení  
-zamestnanci, ktorí by mohli prevziať náročnejšie úlohy – teda  
-upozornenie na dlhodobé „vyhladovanie“ talent pipeline, ktoré  
-krátkodobá automatizácia spôsobuje.  
+**IBM** zautomatizovala vyše 90 % rutinnej HR agendy. Pri zložitejších  
+prípadoch však narazila na limity a dnes trojnásobne naberá juniorov.  
+
+HR riaditeľka Nickle LaMoreaux varuje: kto dnes neprijíma mladých, o pár rokov  
+nebude mať skúsených ľudí na náročnejšie úlohy.  
 
 
-### IgniteTech: Extrémny experiment opačným smerom  
+### IgniteTech: Extrém opačným smerom  
 
-Zaujímavou výnimkou je softvérová firma **IgniteTech**, kde  
-k prepúšťaniu neviedla samotná AI, ale **odmietanie** AI zo strany  
-zamestnancov. CEO Eric Vaughan v priebehu jedného roka prepustil  
-takmer 80 % zamestnancov nie pre slabé výkony, ale preto, že  
-odmietali prijať a integrovať AI takým tempom, aké považoval za  
-nevyhnutné pre prežitie firmy. Tento prípad ukazuje opačný pól  
-spektra – firmu, ktorá vsadila všetko na rýchlu adaptáciu AI a bola  
-ochotná kvôli tomu stratiť väčšinu pôvodného tímu.  
+CEO **IgniteTech** Eric Vaughan prepustil za rok takmer 80 % ľudí. Nie pre  
+slabý výkon, ale preto, že odmietali prijať AI dostatočne rýchlo. Firma  
+vsadila všetko na rýchlu adaptáciu.  
 
 
-### Meta – dodatok: žaloba kvôli výberu na prepustenie pomocou AI  
+### Zaujímavosť na záver: keď prepúšťala AI  
 
-K už opísanému prípadu Mety pribudol v lete 2026 znepokojivý právny  
-spor. Dvadsaťšesť súčasných a bývalých zamestnancov Mety podalo na  
-federálny súd v Oaklande žalobu s tvrdením, že si ich firma vybrala na  
-prepustenie po tom, čo čerpali zdravotnú alebo rodičovskú dovolenku,  
-prípadne požiadali o úpravu pracovných podmienok pre zdravotné  
-postihnutie – pričom AI mala zohrávať úlohu aj pri samotnom  
-rozhodovaní o tom, kto vo firme skončí. Nezávisle od výsledku sporu  
-ide o ukážku rizika, ktoré sa v predošlých kapitolách iba naznačovalo:  
-keď AI vstupuje do citlivých personálnych rozhodnutí, hrozí, že  
-prevezme aj skryté vzorce diskriminácie.  
+Startup Andon Labs zveril AI agentke **Luna** (na modeli Claude) riadenie  
+skutočného obchodu v San Franciscu. V auguste 2026 Luna prepustila  
+zamestnanca, ktorý meškal na 17 z 23 zmien.  
+
+Rozhodnutie nebolo plne samostatné. Luna „zabudla“ vlastnú pracovnú príručku a  
+tím Andon Labs ju musel naviesť. Obchod je navyše stratový – za päť mesiacov  
+prišiel asi o 40 000 zo 100 000 dolárov.  
+
+AI teda zatiaľ nezvláda ani jednoduchú prevádzku, nieto komplexné personálne  
+rozhodovanie vo veľkých firmách.  
 
 
-### Zaujímavosť na záver: keď „vyhadzovala“ samotná AI  
+### Čísla: ľútosť a návraty  
 
-Netradičný uzáver ponúka experiment startupu Andon Labs zo San  
-Francisca, ktorý poveril model Claude riadením skutočného obchodu so  
-skutočným tímom zamestnancov. Jeden zamestnanec meškal na 17 z 23  
-zmien a Claude – po upozornení, že formálne varovania už boli  
-vyčerpané – sa napokon rozhodol ho prepustiť. Nešlo o plne autonómne  
-rozhodnutie (asistoval mu tím Andon Labs), no experiment zároveň  
-ukázal aj limity: za päť mesiacov klesol zostatok na účte obchodu zo  
-100-tisíc na necelých 61-tisíc dolárov, čo dokumentuje, že AI zatiaľ  
-nie je pripravená ani na jednoduché riadenie prevádzky – nieto na  
-komplexné personálne rozhodovanie vo veľkých firmách.  
+- **55 %** firiem, ktoré prepúšťali kvôli AI, to oľutovalo (Forrester,  
+  Orgvue).  
+- Prieskum Careerminds (február 2026, 600 HR profesionálov): **dve tretiny**  
+  firiem už prepustených znova prijímajú, viac ako polovica návratov prebehla  
+  **do šiestich mesiacov**.  
+- **Gartner** odhaduje, že do roku 2027 polovica firiem, ktoré pre AI  
+  zoštíhlili zákaznícku podporu, bude ľudí opäť hľadať.  
+- Forrester varuje pred **„AI washingom“** – škrty z finančných dôvodov sa  
+  prezentujú ako dôsledok AI.  
+
+
+### Stav k novembru 2026  
+
+AI bola podľa Challenger, Gray & Christmas do októbra 2026 najčastejšie  
+uvádzaným dôvodom prepúšťania v USA. Technologické firmy tento rok prepustili  
+vyše 200 000 ľudí (TrueUp).  
+
+Vlna sa však sústredila do polovice roka. V máji pripadalo na AI až 40 %  
+ohlásených škrtov, v októbri už menej ako 3 %.  
 
 
 ### Čo z toho vyplýva?  
 
-Skúsenosti firiem ako Meta, GymBeam, McDonald's, Klarna, Ford,  
-Duolingo, Block, Atlassian, IBM či IgniteTech ponúkajú niekoľko  
-zásadných ponaučení:  
+1.  **AI zvláda rutinu, v zložitých situáciách zlyháva.** Pri podvodoch,  
+    sťažnostiach či neštandardných požiadavkách je človek nenahraditeľný.  
+2.  **Automatizácia bez pochopenia procesov je recept na problém.** Ford aj  
+    McDonald's zistili, že technológia sama kvalitu nezaručí.  
+3.  **Lepšia je spolupráca než náhrada.** Model „human-in-the-loop“ (AI  
+    pripraví podklady, človek rozhodne) funguje najlepšie – príkladom je  
+    GymBeam.  
+4.  **Bez rekvalifikácie a náboru juniorov hrozí nedostatok talentov.**  
+    Varovaním je príklad IBM.  
+5.  **Dôvera je krehká.** Odpor zamestnancov zastavil plány Mety. Duolingu  
+    ublížila už samotná komunikácia.  
+6.  **AI v personálnych rozhodnutiach nesie právne riziká.** Žaloba voči Mete  
+    ukazuje, že algoritmus môže znevýhodniť chránené skupiny.  
 
-1.  **AI je skvelá na opakujúce sa úlohy, ale zlyháva v komplexných  
-    situáciách.** Automatizácia zákazníckej podpory funguje pri  
-    štandardných otázkach, no pri riešení podvodov, sťažností či  
-    neštandardných požiadaviek je ľudský prístup nenahraditeľný.  
-2.  **Nahrádzanie ľudí AI bez pochopenia procesov je recept na  
-    katastrofu.** Ford a McDonald's zaplatili miliardy za lekciu, že  
-    technológia sama o sebe negarantuje kvalitu.  
-3.  **Najlepšou stratégiou nie je nahrádzanie, ale spolupráca.** Model  
-    „human-in-the-loop“ – kde AI pripravuje podklady a človek  
-    rozhoduje – prináša najlepšie výsledky. GymBeam je  
-    ukážkovým príkladom: chatbot rieši časť požiadaviek autonómne,  
-    pri zložitejších pripravuje dáta pre ľudí.  
-4.  **Stratégia „znížime počet ľudí a nahradíme ich AI“ zlyháva,  
-    ak firma zároveň neinvestuje do rekvalifikácie.** Tí, ktorí  
-    prídu o prácu, často nenájdu uplatnenie inde, zatiaľ čo firmy  
-    zápasia s nedostatkom kvalifikovanej pracovnej sily na nové  
-    AI-riadené pozície – ako ukazuje aj príklad IBM a jeho návratu  
-    k juniorskému náboru.  
-5.  **Dôvera zamestnancov aj zákazníkov je krehká.** Keď Meta  
-    zamestnanci pocítili, že ich AI chce nahradiť, nastala vnútorná  
-    vzbura, ktorá prinútila vedenie zmeniť plány. Podobne Duolingo  
-    ukázalo, že aj samotná komunikácia o „AI-first“ stratégii dokáže  
-    poškodiť značku bez ohľadu na to, či reálne prepúšťanie  
-    nasledovalo.  
-6.  **AI zasahujúca do personálnych rozhodnutí prináša nové právne  
-    a etické riziká.** Žaloba voči Mete naznačuje, že algoritmické  
-    rozhodovanie o prepúšťaní môže nevedomky reprodukovať  
-    diskriminačné vzorce.  
+Budúcnosť trhu práce zrejme nebude v totálnom nahrádzaní ľudí, ale v **premene  
+pracovných miest**. Niektoré profesie zaniknú (prekladatelia v GymBeame), iné  
+sa zmenia a vzniknú nové (inžinieri AI agentov).  
 
-Podľa odhadu Gartneru by do roku 2027 mala polovica firiem, ktoré pre  
-AI prepustili zákaznícku podporu, opäť hľadať ľudí na podobné pozície  
-– čo dobre dopĺňa už spomínané štatistiky Orgvue (55 % oľutovaných  
-rozhodnutí) a prieskum medzi manažérmi (91 % presvedčených, že AI  
-nesplnila sľuby).  
-
-Budúcnosť trhu práce teda zrejme nebude v totálnom nahrádzaní ľudí  
-strojmi, ale v **premene pracovných miest**. Niektoré profesie  
-zaniknú (ako prekladatelia v GymBeame), iné sa zásadne  
-zmenia a vzniknú úplne nové (inžinieri pre autonómnych agentov).  
-Ako ukazujú príklady firiem, ktoré museli cúvať, **unáhlená  
-automatizácia bez pochopenia ľudskej dimenzie práce je cestou  
-do slepej uličky**.  
+Firmy, ktoré museli cúvnuť, ukazujú jedno: **unáhlená automatizácia bez  
+pochopenia ľudskej dimenzie práce vedie do slepej uličky.**
