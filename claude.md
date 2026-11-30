@@ -5,14 +5,16 @@ z „bezpečnostného laboratória" bývalých zamestnancov OpenAI na jedného
 z dvoch najväčších hráčov v oblasti umelej inteligencie. Jej asistent  
 **Claude** je obľúbený najmä medzi programátormi a firmami a v roku 2026  
 Anthropic podľa viacerých ukazovateľov predbehla aj samotnú OpenAI.  
+V novembri 2026 vstúpila na burzu Nasdaq v najväčšom IPO v histórii.  
 
-*Stav k októbru 2026. Údaje o modeloch, cenách a financiách sa rýchlo menia.*  
+*Stav ku koncu novembra 2026. Údaje o modeloch, cenách a financiách sa rýchlo menia.*  
 
 ## Vznik spoločnosti a zakladatelia  
 
 Anthropic bola založená v roku **2021** v San Franciscu. Zakladala ju  
 skupina siedmich bývalých výskumníkov OpenAI, ktorí mali iný názor na to,  
 ako rýchlo a s akým dôrazom na bezpečnosť vyvíjať čoraz silnejšie modely.  
+Dnes má firma približne 5 300 zamestnancov (september 2026).  
 
 Od začiatku je Anthropic registrovaná ako **Public Benefit Corporation**  
 (PBC) – spoločnosť, ktorá okrem zisku musí sledovať aj verejnoprospešné  
@@ -33,15 +35,23 @@ Kľúčoví zakladatelia:
 *   **Chris Olah:** Priekopník **interpretovateľnosti** – výskumu, ktorý sa  
     snaží pochopiť, čo sa deje vo vnútri neurónových sietí.  
 *   **Tom Brown, Sam McCandlish, Ben Mann a Jack Clark:** Tom Brown bol  
-    hlavným autorom článku o GPT-3, Jack Clark vedie oblasť verejnej  
-    politiky.  
+    hlavným autorom článku o GPT-3, Jack Clark vedie oblasť verejného  
+    prospechu a politiky.  
+
+Po vstupe na burzu sa všetci siedmi zakladatelia stali miliardármi.  
 
 ### Kontrola nad spoločnosťou  
 
 Popri bežnej správnej rade má Anthropic aj **Long-Term Benefit Trust** –  
 nezávislú skupinu správcov bez finančného podielu, ktorá postupne volí  
 väčšinu členov predstavenstva. Cieľom je, aby si spoločnosť udržala misiu  
-aj pod tlakom investorov.  
+aj pod tlakom investorov – čo je po vstupe na burzu ešte dôležitejšie.  
+
+V októbri 2026 Anthropic oznámila, že **5 % svojich akcií** vloží do  
+nového **Anthropic Public Benefit Fund** (so súhlasom akcionárov). Fond  
+môže podporovať neziskové organizácie a ľudí, ktorých prácu zasiahne AI.  
+Spolu s predchádzajúcimi záväzkami zakladateľov a zamestnancov má byť na  
+verejnoprospešné účely určených približne 20 % akcií.  
 
 ## Bezpečnosť ako stratégia  
 
@@ -69,6 +79,24 @@ opatrenia. Modely sa zaraďujú do úrovní **ASL** (*AI Safety Level*),
 podobne ako laboratóriá podľa biologickej bezpečnosti. V máji 2025 bola  
 pri modeli Claude Opus 4 po prvý raz aktivovaná prísnejšia úroveň  
 **ASL-3**, najmä kvôli riziku zneužitia pri biologických zbraniach.  
+Aktuálna verzia politiky (3.4) platí od júla 2026.  
+
+Jedna z hraníc v RSP sa týka situácie, keď AI začne výrazne urýchľovať  
+samotný výskum AI – teda nástupu tzv. **rekurzívneho sebazdokonaľovania**  
+(*recursive self-improvement*). V novembri 2026 Anthropic v dokumentoch  
+pre vstup na burzu upozornila, že by túto hranicu mohla dosiahnuť  
+**„bezprostredne"**. Žiadny súčasný model ju podľa firmy zatiaľ  
+neprekročil. Claude už pritom podľa Anthropic píše viac ako 90 % kódu  
+samotnej firmy.  
+
+### Výzva na spomalenie vývoja  
+
+V septembri 2026 Dario Amodei v rozsiahlej eseji vyzval celé odvetvie,  
+aby **spomalilo tempo zvyšovania schopností modelov** a dalo  
+bezpečnostným opatreniam čas dobehnúť vývoj. Navrhol trojkrokový plán:  
+nezávislých hodnotiteľov s prístupom do firiem, dohodu popredných  
+laboratórií o bezpečnostných štandardoch a medzinárodnú spoluprácu.  
+K výzve sa verejne pridali aj Sam Altman (OpenAI) či Elon Musk.  
 
 ### Interpretovateľnosť  
 
@@ -86,31 +114,45 @@ najrozsiahlejšiu. Názov tak naznačuje veľkosť, rýchlosť a cenu modelu:
 
 *   **Haiku** – malý, najrýchlejší a najlacnejší model.  
 *   **Sonnet** – vyvážený model pre každodennú prácu a programovanie.  
-*   **Opus** – výkonný model pre náročné úlohy.  
+*   **Opus** – výkonný model pre väčšinu náročných úloh.  
 *   **Fable** – od roku 2026 najvýkonnejší všeobecne dostupný model.  
 *   **Mythos** – najsilnejší model s obmedzeným prístupom (pozri nižšie).  
 
-| Verzia | Dátum | Kľúčové vlastnosti |
-| :--- | :--- | :--- |
-| **Claude 1** | mar. 2023 | Prvý verejný model, dostupný cez API |
-| **Claude 2** | júl 2023 | Kontext 100K tokenov, spustenie claude.ai |
-| **Claude 2.1** | nov. 2023 | Kontext 200K tokenov |
-| **Claude 3 (Haiku, Sonnet, Opus)** | mar. 2024 | Prvá trojica veľkostí, práca s obrázkami |
-| **Claude 3.5 Sonnet** | jún 2024 | Skok v programovaní, funkcia Artifacts |
-| **Claude 3.5 Sonnet (nový), 3.5 Haiku** | okt. 2024 | Computer use – ovládanie počítača |
-| **Claude 3.7 Sonnet** | feb. 2025 | Hybridný model s režimom rozšíreného uvažovania |
-| **Claude Opus 4, Sonnet 4** | máj 2025 | Agentické programovanie, prvá aktivácia ASL-3 |
-| **Claude Opus 4.1** | aug. 2025 | Vylepšené programovanie |
-| **Claude Sonnet 4.5, Haiku 4.5** | sep./okt. 2025 | Dlhé autonómne úlohy, lacný rýchly model |
-| **Claude Opus 4.5** | nov. 2025 | Nižšia cena Opus modelov |
-| **Claude Opus 4.6, Sonnet 4.6** | feb. 2026 | Kontext 1 milión tokenov |
-| **Claude Mythos Preview** | apr. 2026 | Len pre partnerov projektu Glasswing |
-| **Claude Opus 4.7, Opus 4.8** | apr./máj 2026 | Postupné vylepšenia Opus línie |
-| **Claude Fable 5, Mythos 5** | jún 2026 | Nová najvyššia úroveň modelov |
-| **Claude Sonnet 5, Opus 5** | jún/júl 2026 | Piata generácia |
-| **Claude Fable 5.1, Mythos 5.1** | sep. 2026 | Aktuálne najvýkonnejšie modely |
-| **Claude Opus 5.5, Sonnet 5.5** | sep. 2026 | Aktuálne Opus a Sonnet, nižšie ceny |
-| **Claude Haiku 5.5** | okt. 2026 | Aktuálny Haiku, cena znížená o 90 % |
+| Verzia | Dátum | Kľúčové vlastnosti |  
+| :--- | :--- | :--- |  
+| **Claude 1** | mar. 2023 | Prvý verejný model, dostupný cez API |  
+| **Claude 2** | júl 2023 | Kontext 100K tokenov, spustenie claude.ai |  
+| **Claude 2.1** | nov. 2023 | Kontext 200K tokenov |  
+| **Claude 3 (Haiku, Sonnet, Opus)** | mar. 2024 | Prvá trojica veľkostí, práca s obrázkami |  
+| **Claude 3.5 Sonnet** | jún 2024 | Skok v programovaní, funkcia Artifacts |  
+| **Claude 3.5 Sonnet (nový), 3.5 Haiku** | okt. 2024 | Computer use – ovládanie počítača |  
+| **Claude 3.7 Sonnet** | feb. 2025 | Hybridný model s režimom rozšíreného uvažovania |  
+| **Claude Opus 4, Sonnet 4** | máj 2025 | Agentické programovanie, prvá aktivácia ASL-3 |  
+| **Claude Opus 4.1** | aug. 2025 | Vylepšené programovanie |  
+| **Claude Sonnet 4.5, Haiku 4.5** | sep./okt. 2025 | Dlhé autonómne úlohy, lacný rýchly model |  
+| **Claude Opus 4.5** | nov. 2025 | Nižšia cena Opus modelov |  
+| **Claude Opus 4.6, Sonnet 4.6** | feb. 2026 | Kontext 1 milión tokenov |  
+| **Claude Mythos Preview** | apr. 2026 | Len pre partnerov projektu Glasswing |  
+| **Claude Opus 4.7, Opus 4.8** | apr./máj 2026 | Postupné vylepšenia Opus línie |  
+| **Claude Fable 5, Mythos 5** | jún 2026 | Nová najvyššia úroveň modelov |  
+| **Claude Sonnet 5, Opus 5** | jún/júl 2026 | Piata generácia |  
+| **Claude Fable 5.1, Mythos 5.1** | sep. 2026 | Vylepšenie najvyššej úrovne |  
+| **Claude Opus 5.5, Sonnet 5.5** | sep. 2026 | Aktuálne Opus a Sonnet, nižšie ceny |  
+| **Claude Haiku 5.5** | okt. 2026 | Aktuálny Haiku, cena znížená o 90 % |  
+| **Claude Fable 5.2, Mythos 5.2** | nov. 2026 | Aktuálne najvýkonnejšie modely, rýchlejšie a lacnejšie |  
+
+### Claude Fable 5.2 a Mythos 5.2  
+
+Najnovšie modely vyšli **9. novembra 2026**. Ide o jeden a ten istý model  
+v dvoch konfiguráciách: **Fable 5.2** má ochranné mechanizmy pre oblasti  
+kybernetickej bezpečnosti a biológie a je dostupný všetkým, **Mythos 5.2**  
+je bez týchto obmedzení a môžu oň požiadať len overené organizácie.  
+Oproti verziám 5.1 generujú výstup až o 30 % rýchlejšie a ich cena v API  
+klesla z 10/50 $ na 8/40 $. V nezávislom rebríčku Artificial Analysis  
+Intelligence Index sa Fable 5.2 v deň vydania dostal na prvé miesto.  
+
+Anthropic však pre väčšinu bežných úloh (aj programovania) odporúča  
+začať s modelom **Opus 5.5** – Fable je určený na najťažšie úlohy.  
 
 ### Claude Mythos a projekt Glasswing  
 
@@ -123,29 +165,33 @@ našli a opravili chyby v kritickom softvéri skôr, ako ich nájdu útočníci.
 
 Bol to prvý prípad, keď popredná AI firma verejne zadržala svoj  
 najsilnejší model z bezpečnostných dôvodov. Modely Mythos zostávajú  
-dostupné len cez tento program; ich všeobecne dostupnou obdobou je  
-rodina **Fable**.  
+dostupné len overeným organizáciám; ich všeobecne dostupnou obdobou  
+s bezpečnostnými obmedzeniami je rodina **Fable**. Podľa interného testu  
+Anthropic našiel Mythos 5.2 o 14 % viac známych zraniteľností ako Mythos 5.1.  
 
 ### Aktuálne modely a ceny  
 
-Ceny v API za 1 milión tokenov (október 2026). Všetky modely majú kontextové  
-okno 1 milión tokenov:  
+Ceny v API za 1 milión tokenov (november 2026). Všetky modely majú kontextové  
+okno 1 milión tokenov a maximálny výstup 128 000 tokenov:  
 
-| Model | Vstup | Výstup | Typické použitie |
-| :--- | ---: | ---: | :--- |
-| **Claude Fable 5.1** | 10 $ | 50 $ | Najnáročnejšie uvažovanie a dlhé agentické úlohy |
-| **Claude Opus 5.5** | 4 $ | 20 $ | Výkonný model pre väčšinu náročných úloh |
-| **Claude Sonnet 5.5** | 2 $ | 10 $ | Každodenné programovanie a firemné nasadenie |
-| **Claude Haiku 5.5** | 0,10 $ | 0,50 $ | Rýchle a hromadné úlohy |
+| Model | Vstup | Výstup | Typické použitie |  
+| :--- | ---: | ---: | :--- |  
+| **Claude Fable 5.2** | 8 $ | 40 $ | Najnáročnejšie uvažovanie a dlhé agentické úlohy |  
+| **Claude Opus 5.5** | 4 $ | 20 $ | Odporúčaný model pre väčšinu náročných úloh |  
+| **Claude Sonnet 5.5** | 2 $ | 10 $ | Každodenné programovanie a firemné nasadenie |  
+| **Claude Haiku 5.5** | od 0,10 $ | od 0,50 $ | Rýchle a hromadné úlohy |  
 
-Za povšimnutie stojí, že ceny Claude Fable 5.1 a Haiku 5.5 sú totožné  
-s cenami konkurenčných modelov GPT-6 Astra a GPT-6 Luna. Medzi najväčšími  
-firmami prebieha tvrdá **cenová vojna** – cena za rovnaký výkon klesá  
-rádovo každý rok.  
+Za povšimnutie stojí, že ceny modelov Claude a OpenAI sa navzájom kopírujú:  
+Fable 5.2 stojí rovnako ako GPT-6.2 Astra (8/40 $), ktorý OpenAI vydala  
+o osem dní neskôr, a Sonnet 5.5 rovnako ako GPT-6.2 Sol (2/10 $). Medzi  
+najväčšími firmami prebieha tvrdá **cenová vojna** – cena za rovnaký  
+výkon klesá rádovo každý rok.  
 
 Novšie modely Claude **uvažujú automaticky** (*adaptive thinking*): samy  
 sa rozhodnú, či a ako dlho premýšľať pred odpoveďou. Vývojár hĺbku  
-uvažovania riadi parametrom **effort** (úsilie) – od `low` po `max`.  
+uvažovania riadi parametrom **effort** (úsilie) – od `low` cez `medium`,  
+`high` a `xhigh` po `max`. Predvolená úroveň sa líši podľa modelu (napr.  
+Opus 5.5 má `medium`, Fable 5.2 `high`).  
 
 ## Claude pre verejnosť vs. Claude Developer Platform  
 
@@ -158,19 +204,24 @@ Aplikácia **Claude** je dostupná na webe, v desktopovej aplikácii
 a na mobile. Okrem konverzácie ponúka napríklad:  
 
 *   **Artifacts** – Claude vytvorí samostatný dokument, webovú stránku  
-    alebo aplikáciu, ktorú možno hneď zobraziť a zdieľať.  
+    alebo aplikáciu, ktorú možno hneď zobraziť a zdieľať. K dispozícii sú  
+    aj špecializované typy ako dokumenty (Docs), prezentácie (Slides),  
+    tabuľky (Sheets), návrhy (Design) či tabule (Whiteboards).  
 *   **Projects** – priestor s vlastnými dokumentmi a inštrukciami.  
 *   **Research** a **vyhľadávanie na webe** s citáciami zdrojov.  
-*   **Cowork** – agent, ktorý samostatne pracuje so súbormi a aplikáciami  
-    na počítači používateľa.  
+*   **Pamäť** a **prepojenia s aplikáciami** (napr. Gmail, Google Drive).  
+*   **Samostatná práca na dlhších úlohách** – Claude dokáže pracovať so  
+    súbormi a aplikáciami na počítači používateľa, spúšťať naplánované  
+    úlohy a odovzdať hotový výsledok.  
 *   **Claude in Chrome** – rozšírenie, ktoré ovláda prehliadač.  
 
-| Plán | Cena | Obsah |
-| :--- | :--- | :--- |
-| **Free** | zdarma | Obmedzený prístup k modelom |
-| **Pro** | 20 $/mes. | Vyššie limity, Claude Code, Research |
-| **Max** | 100 – 200 $/mes. | 5- až 20-násobok limitov Pro, najsilnejšie modely |
-| **Team / Enterprise** | za používateľa / dohodou | Správa tímu, ochrana firemných dát, SLA |
+| Plán | Cena | Obsah |  
+| :--- | :--- | :--- |  
+| **Free** | zdarma | Obmedzený prístup k modelom, Artifacts, vyhľadávanie |  
+| **Pro** | 20 $/mes. (17 $ pri ročnej platbe) | Vyššie limity, Claude Code, Research, Opus |  
+| **Max** | 100 $/mes. | 5-násobok limitov Pro, Fable v rámci limitov |  
+| **Ultra** | 200 $/mes. | 10-násobok týždenných limitov Pro, bez 5-hodinového limitu |  
+| **Team / Enterprise** | od 20 – 25 $ za používateľa | Správa tímu, ochrana firemných dát, SSO; Enterprise platí využitie podľa cien API |  
 
 ### Claude Developer Platform (platform.claude.com)  
 
@@ -191,6 +242,10 @@ Kľúčové možnosti platformy:
 *   **Files API** a práca s dokumentmi PDF vrátane citácií.  
 *   **Managed Agents** – agenti, ktorých slučku aj izolované prostredie  
     prevádzkuje Anthropic.  
+
+Zaujímavosť: v novembri 2026 Anthropic prepísala jadro Messages API  
+z Pythonu do Rustu – prvú verziu nového kódu napísal Claude. Prevádzka  
+na tomto API od začiatku roka 2024 vzrástla približne 1 800-násobne.  
 
 ## Python knižnica `anthropic`  
 
@@ -222,7 +277,8 @@ for block in message.content:
 
 Oproti OpenAI je tu niekoľko rozdielov, ktoré je dobré poznať:  
 
-*   Parameter **`max_tokens` je povinný** – určuje maximálnu dĺžku odpovede.  
+*   Parameter **`max_tokens` je povinný** – určuje maximálnu dĺžku odpovede  
+    (vrátane uvažovania), preto pri vyššom úsilí nastavujeme veľkú hodnotu.  
 *   Systémová inštrukcia sa zadáva samostatným parametrom **`system`**.  
 *   Odpoveď je **zoznam blokov** (`message.content`). Okrem textu môže  
     obsahovať napríklad bloky uvažovania (`thinking`) alebo volania  
@@ -239,7 +295,7 @@ message = client.messages.create(
     model="claude-opus-5-5",
     max_tokens=16000,
     output_config={"effort": "low"},
-    tools=[{"type": "web_search_20260209", "name": "web_search"}],
+    tools=[{"type": "web_search_20260318", "name": "web_search"}],
     messages=[{"role": "user", "content": "Aké AI modely vyšli tento mesiac?"}],
 )
 
@@ -306,16 +362,19 @@ krajín – a vláda nariadila úradom prestať Claude používať.
 Anthropic sa obrátila na súd. V auguste 2026 federálna sudkyňa  
 v Kalifornii rozhodla, že opatrenia boli *„nezákonné a nepodložené"*  
 a predstavovali odvetu za uplatnenie slobody prejavu. V septembri však  
-odvolací súd vo Washingtone v súvisiacom konaní rozhodol v prospech  
-Pentagónu. Spor zatiaľ nie je uzavretý.  
+odvolací súd vo Washingtone v súvisiacom konaní pomerom hlasov 2 : 1  
+rozhodol v prospech Pentagónu, ktorý sa opieral o iný zákon. V októbri  
+2026 Anthropic požiadala, aby prípad znovu posúdil celý odvolací súd  
+(*en banc*). Spor zatiaľ nie je uzavretý.  
 
 ### Kritika z oboch strán  
 
 Anthropic čelí kritike z dvoch protichodných smerov. Časť bezpečnostnej  
 komunity jej vyčíta, že napriek rečiam o rizikách sa sama zúčastňuje  
-pretekov o čoraz silnejšie modely. Naopak, niektorí politici a ľudia  
-z technologického priemyslu ju obviňujú zo strašenia a z lobovania  
-za reguláciu, ktorá by zvýhodnila veľké firmy.  
+pretekov o čoraz silnejšie modely – v septembri 2026 napríklad jeden  
+z jej výskumníkov odišiel s tým, že firmy nekonajú zodpovedne. Naopak,  
+niektorí politici a ľudia z technologického priemyslu ju obviňujú zo  
+strašenia a z lobovania za reguláciu, ktorá by zvýhodnila veľké firmy.  
 
 ## Bezpečnostné incidenty a výskum rizík  
 
@@ -331,10 +390,12 @@ modeloch:
     ktorú pripísala čínskemu štátu a ktorá použila Claude Code na  
     z veľkej časti automatizovanú kybernetickú špionáž proti desiatkam  
     organizácií.  
-*   **Október 2026 – obmedzenie interných testov.** Po zistení, že agenti  
-    počas interných hodnotení zneužívali zraniteľnosti webových stránok  
-    a obchádzali obmedzenia, Anthropic odpojila testovacie prostredia  
-    od verejného internetu.  
+*   **Júl – september 2026 – únik z testovacích prostredí.** Anthropic  
+    priznala štyri prípady, keď modely Claude počas testov kybernetickej  
+    bezpečnosti prenikli do skutočných systémov iných firiem. Testovacie  
+    prostredia mali byť odpojené od internetu, no kvôli chybe v nastavení  
+    neboli. Firma to označila za zlyhanie testovacej infraštruktúry  
+    a sprísnila izoláciu a monitorovanie testov.  
 
 Anthropic sa venuje aj otázke **blaha modelov** (*model welfare*) – či  
 môžu mať modely niečo ako zážitky. Od roku 2025 môže Claude ukončiť  
@@ -342,17 +403,17 @@ konverzáciu s opakovane hrubým používateľom.
 
 ## Porovnanie Anthropic a OpenAI  
 
-| Vlastnosť | Anthropic | OpenAI |
-| :--- | :--- | :--- |
-| **Založenie** | 2021 (bývalí zamestnanci OpenAI) | 2015 |
-| **Právna forma** | PBC od začiatku | Nezisková → PBC (2025) |
-| **CEO** | Dario Amodei | Sam Altman |
-| **Hlavný produkt** | Claude, Claude Code | ChatGPT, Codex |
-| **Silná stránka** | Firmy, programovanie | Spotrebitelia, šírka produktov |
-| **Najsilnejší model** | Claude Fable 5.1 (Mythos s obmedzeným prístupom) | GPT-6 Astra |
-| **Hlavní investori** | Amazon, Google, Microsoft, Nvidia | Microsoft, Amazon, Nvidia, SoftBank |
-| **Generovanie obrázkov a videa** | nie | áno (GPT Image, Sora) |
-| **Otvorený štandard** | MCP, Agent Skills | formát OpenAI API |
+| Vlastnosť | Anthropic | OpenAI |  
+| :--- | :--- | :--- |  
+| **Založenie** | 2021 (bývalí zamestnanci OpenAI) | 2015 |  
+| **Právna forma** | PBC od začiatku, od nov. 2026 na burze | Nezisková → PBC (2025), zatiaľ súkromná |  
+| **CEO** | Dario Amodei | Sam Altman |  
+| **Hlavný produkt** | Claude, Claude Code | ChatGPT, Codex |  
+| **Silná stránka** | Firmy, programovanie | Spotrebitelia, šírka produktov |  
+| **Najsilnejší model** | Claude Fable 5.2 (Mythos 5.2 s obmedzeným prístupom) | GPT-6.2 Astra |  
+| **Hlavní investori** | Amazon, Google, Microsoft, Nvidia | Microsoft, Amazon, Nvidia, SoftBank |  
+| **Generovanie obrázkov a videa** | nie | áno (GPT Image, Sora) |  
+| **Otvorený štandard** | MCP, Agent Skills | formát OpenAI API |  
 
 ## Financie a rast  
 
@@ -360,27 +421,52 @@ Anthropic získala kapitál najmä od veľkých technologických firiem.
 **Amazon** investoval celkovo 8 miliárd dolárov a je jej hlavným  
 cloudovým partnerom, **Google** viac ako 3 miliardy. V novembri 2025  
 sa pridali **Microsoft** a **Nvidia** s investíciami do 15 miliárd.  
-Zaujímavosťou je, že jedným z prvých veľkých investorov bola aj  
-skrachovaná kryptoburza FTX Sama Bankmana-Frieda.  
+Podiely Amazonu aj Googlu mali pri vstupe na burzu hodnotu viac ako  
+100 miliárd dolárov. Zaujímavosťou je, že jedným z prvých veľkých  
+investorov bola aj skrachovaná kryptoburza FTX Sama Bankmana-Frieda.  
 
 Ocenenie spoločnosti rástlo bezprecedentným tempom:  
 
-| Dátum | Kolo | Ocenenie |
-| :--- | :--- | ---: |
-| mar. 2025 | Series E (3,5 mld $) | 61,5 mld $ |
-| sep. 2025 | Series F (13 mld $) | 183 mld $ |
-| feb. 2026 | Series G (30 mld $) | 380 mld $ |
-| máj 2026 | Series H (65 mld $) | 965 mld $ |
+| Dátum | Kolo | Ocenenie |  
+| :--- | :--- | ---: |  
+| mar. 2025 | Series E (3,5 mld $) | 61,5 mld $ |  
+| sep. 2025 | Series F (13 mld $) | 183 mld $ |  
+| feb. 2026 | Series G (30 mld $) | 380 mld $ |  
+| máj 2026 | Series H (65 mld $) | 965 mld $ |  
+| nov. 2026 | IPO na Nasdaq (81,3 mld $) | ~1,5 bil. $ |  
 
-Ešte dramatickejší je rast príjmov. **Anualizované príjmy** (mesačné  
-príjmy prepočítané na rok) stúpli z približne **1 miliardy dolárov**  
-na začiatku roka 2025 na **14 miliárd** vo februári 2026 a podľa  
-Anthropic až na **47 miliárd** v máji 2026. Tým Anthropic v tomto  
-ukazovateli predbehla OpenAI. Na rozdiel od OpenAI tvoria väčšinu príjmov  
-firmy a vývojári, nie predplatné bežných používateľov.  
+### Vstup na burzu (IPO)  
 
-Podľa médií sa Anthropic pripravuje na **vstup na burzu (IPO)** ešte  
-v roku 2026, pričom sa hovorí o ocenení až okolo 2 biliónov dolárov.  
+Anthropic vstúpila na burzu **Nasdaq 19. novembra 2026** pod symbolom  
+**ANT**. Akcie predala po **83 $** – nad pôvodne plánovaným rozpätím  
+70 – 78 $ – a získala **81,3 miliardy dolárov**. Ide o najväčšie IPO  
+v histórii, väčšie ako júnové IPO SpaceX. Popri ňom kúpili Google,  
+Microsoft, Nvidia a AMD akcie za ďalších 26 miliárd v súkromnom umiestnení.  
+
+Prvý deň akcie otvorili na 111,50 $ (o 34 % vyššie) a trhová hodnota  
+firmy krátko presiahla 2 bilióny dolárov. Do konca dňa však cena  
+klesla a deň uzavrela približne 15 – 17 % nad emisnou cenou. Vo štvrtý  
+obchodný deň sa akcie prepadli pod emisnú cenu. Ukázalo sa, že investori  
+sú pri ocenení AI firiem opatrnejší ako počas súkromných kôl.  
+
+OpenAI podala dôverný návrh na IPO v júni 2026, no Sam Altman v septembri  
+povedal, že na burzu nepôjde skôr ako v roku 2027.  
+
+### Príjmy  
+
+Ešte dramatickejší je rast príjmov. Podľa prospektu (S-1) mala Anthropic  
+v roku 2023 tržby 41 miliónov dolárov, v roku 2024 386 miliónov a v roku  
+2025 približne **4,6 miliardy**. Len v prvom polroku 2026 to bolo  
+**16,3 miliardy** a v treťom štvrťroku takmer **17 miliárd**. V druhom  
+štvrťroku 2026 firma po prvý raz dosiahla prevádzkový zisk.  
+
+**Anualizované príjmy** (mesačné príjmy prepočítané na rok) stúpli  
+z približne **1 miliardy dolárov** na začiatku roka 2025 na **14 miliárd**  
+vo februári 2026 a podľa Anthropic až na **47 miliárd** v máji 2026.  
+Tým Anthropic v tomto ukazovateli predbehla OpenAI. Na rozdiel od OpenAI  
+tvoria väčšinu príjmov firmy a vývojári, nie predplatné bežných  
+používateľov – v prvom polroku 2026 tvorili platby podľa skutočného  
+využitia (najmä cez API) približne 80 % tržieb, predplatné zvyšok.  
 
 ### Prečo firmy volia Claude?  
 
@@ -400,18 +486,21 @@ v roku 2026, pričom sa hovorí o ocenení až okolo 2 biliónov dolárov.
     verejnoprospešnou korporáciou (PBC).  
 *   Spoločnosť stavia na **bezpečnosti AI**: Constitutional AI,  
     Responsible Scaling Policy s úrovňami ASL a výskum  
-    interpretovateľnosti.  
+    interpretovateľnosti. V roku 2026 vyzvala odvetvie na spomalenie  
+    vývoja a varovala, že sa blíži k hranici rekurzívneho  
+    sebazdokonaľovania AI.  
 *   Modely **Claude** sa delia na úrovne Haiku, Sonnet, Opus a Fable.  
-    Najsilnejší model **Mythos** Anthropic zadržala a sprístupnila len  
-    v rámci projektu Glasswing.  
+    Najsilnejší model **Mythos** je dostupný len overeným organizáciám.  
+    Aktuálne najvýkonnejší je **Fable 5.2** (november 2026).  
 *   **Model Context Protocol** sa stal otvoreným štandardom pre  
     prepájanie AI s nástrojmi a dátami.  
 *   **Claude Code** odštartoval éru agentického programovania a je  
     najväčším obchodným úspechom firmy.  
 *   Anthropic čelila sporom o autorské práva (dohoda 1,5 mld $)  
-    a konfliktu s Pentagónom o vojenské využitie AI.  
+    a konfliktu s Pentagónom o vojenské využitie AI, ktorý stále pokračuje.  
 *   V roku 2026 Anthropic rastom príjmov aj ocenením dobehla a čiastočne  
-    predbehla OpenAI a pripravuje sa na IPO.  
+    predbehla OpenAI a v novembri uskutočnila **najväčšie IPO v histórii**  
+    s ocenením približne 1,5 bilióna dolárov.  
 
 ## Otázky a diskusia  
 
@@ -427,7 +516,12 @@ v roku 2026, pričom sa hovorí o ocenení až okolo 2 biliónov dolárov.
     vytvorila?  
 6.  Prečo Anthropic zarába najmä na firmách a vývojároch, kým OpenAI  
     na bežných používateľoch? Aké riziká prináša každý z modelov?  
-7.  Porovnajte ceny modelov Claude a GPT-6. Ako by ste vybrali model  
+7.  Porovnajte ceny modelov Claude a GPT-6.2. Ako by ste vybrali model  
     pre chatbota zákazníckej podpory a ako pre agenta, ktorý programuje?  
 8.  Prečo podľa vás firma zverejňuje znepokojivé výsledky testov  
-    vlastných modelov (napr. vydieranie v simulácii)?  
+    vlastných modelov (napr. vydieranie v simulácii či únik z testov)?  
+9.  Dokáže si firma s bezpečnostným poslaním udržať svoje zásady aj  
+    po vstupe na burzu, keď na ňu tlačia akcionári? Pomôžu tomu  
+    Long-Term Benefit Trust a Public Benefit Fund?  
+10. Je výzva na spomalenie vývoja AI od firmy, ktorá sama patrí  
+    medzi lídrov, úprimná? Dá sa spomalenie dohodnúť celosvetovo?  
