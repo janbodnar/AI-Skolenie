@@ -1,5 +1,57 @@
 # Úlohy
 
+Praktické úlohy
+
+## Obrazky
+
+`obrazky.zip`
+
+1. Vytvor čiernobiele kópie. 
+2. Vytvor zmenšené kópie.
+
+## Firma
+
+Vyrieš úlohy z fiktívnej firmy v `kurz-data-firma.zip`  
+
+## Sentiment analýza
+
+Sprav sentiment analýzu filmov, súbor `film-reviews.csv`
+
+## Extrakcia dát
+
+- [ ] Zo životopisov (zivotopisy.zip) vytiahni meno, poslednú pozíciu a tri kľúčové zručnosti.
+
+## No-code 
+
+Vytvor aplikácia v jazyku Python a knižnici tkinter
+
+- jednoduchý prehliadač jedného obrázku *(knižnica Pillow – tkinter sám otvára len PNG a GIF, nie JPEG)*
+- komplexnejší image browser *(knižnica Pillow – načítanie JPEG a tvorba náhľadov)*
+- jednoduchý text editor
+- vyhľadávač veľkých súborov
+- kalkulačka (základné operácie, história výpočtov)
+- prevodník jednotiek (dĺžka, hmotnosť, teplota, mena)
+- stopky a minútka (odpočítavanie so zvukovým upozornením)
+- generátor hesiel (dĺžka, typy znakov, kopírovanie do schránky)
+- zoznam úloh (pridanie, odškrtnutie, uloženie do súboru)
+- poznámkový blok s kategóriami (ukladanie do SQLite)
+- prehrávač hudby (zoznam skladieb z priečinka, play/pause/ďalšia) *(knižnica pygame – tkinter nevie prehrávať zvuk)*
+- analyzátor textu (počet slov, najčastejšie slová, dĺžka viet)
+- čítačka kníh (otvorenie .txt knihy, stránkovanie, záložky)
+- prehliadač PDF súborov (zoznam PDF, náhľad textu, metadáta) *(knižnica pypdf – čítanie textu a metadát z PDF)*
+- hromadné premenovanie súborov (prefix, číslovanie, náhľad zmien)
+- vyhľadávač duplicitných súborov (porovnanie podľa hashu)
+- zmenšovač obrázkov (hromadná zmena veľkosti a formátu) *(knižnica Pillow – zmena veľkosti a konverzia formátov)*
+- prehliadač CSV súborov (tabuľka, triedenie, filtrovanie)
+- kreslenie (plátno, farby, hrúbka čiary, uloženie obrázka) *(knižnica Pillow – na uloženie do PNG; bez nej len do PostScriptu)*
+- hra had alebo piškvorky
+- kvíz (otázky zo súboru JSON, skóre na konci)
+- monitor systému (CPU, RAM, disk, priebežná aktualizácia) *(knižnica psutil – vyťaženie CPU a pamäte)*
+
+
+
+
+
 ## Facility data
 
 `facility.xlsx`
@@ -15,9 +67,10 @@ Purpose: Identifies "hotspot" floors requiring the most maintenance.
 Average Days to Resolve by Priority (Bar Chart):  
 Purpose: Evaluates response times across Critical vs. Low priority issues.  
 
-## Extrakcia dát
 
-- [ ] Zo životopisov (zivotopisy.zip) vytiahni meno, poslednú pozíciu a tri kľúčové zručnosti.
+
+
+
 
 ## Eshop 
 
@@ -57,45 +110,10 @@ Prompts for `eshop_sales_2025.csv`
 - "What questions *can't* this data answer?"
 - "Predict sales for January 2026. How confident are you?"
 
-## Obrazky
-
-`obrazky.zip`
-
-1. Vytvor čiernobiele kópie. 
-2. Vytvor zmenšené kópie.
 
 
-## No-code 
-
-Vytvor aplikácia v jazyku Python a knižnici tkinter
-
-- jednoduchý prehliadač jedného obrázku *(knižnica Pillow – tkinter sám otvára len PNG a GIF, nie JPEG)*
-- komplexnejší image browser *(knižnica Pillow – načítanie JPEG a tvorba náhľadov)*
-- jednoduchý text editor
-- vyhľadávač veľkých súborov
-- kalkulačka (základné operácie, história výpočtov)
-- prevodník jednotiek (dĺžka, hmotnosť, teplota, mena)
-- stopky a minútka (odpočítavanie so zvukovým upozornením)
-- generátor hesiel (dĺžka, typy znakov, kopírovanie do schránky)
-- zoznam úloh (pridanie, odškrtnutie, uloženie do súboru)
-- poznámkový blok s kategóriami (ukladanie do SQLite)
-- prehrávač hudby (zoznam skladieb z priečinka, play/pause/ďalšia) *(knižnica pygame – tkinter nevie prehrávať zvuk)*
-- analyzátor textu (počet slov, najčastejšie slová, dĺžka viet)
-- čítačka kníh (otvorenie .txt knihy, stránkovanie, záložky)
-- prehliadač PDF súborov (zoznam PDF, náhľad textu, metadáta) *(knižnica pypdf – čítanie textu a metadát z PDF)*
-- hromadné premenovanie súborov (prefix, číslovanie, náhľad zmien)
-- vyhľadávač duplicitných súborov (porovnanie podľa hashu)
-- zmenšovač obrázkov (hromadná zmena veľkosti a formátu) *(knižnica Pillow – zmena veľkosti a konverzia formátov)*
-- prehliadač CSV súborov (tabuľka, triedenie, filtrovanie)
-- kreslenie (plátno, farby, hrúbka čiary, uloženie obrázka) *(knižnica Pillow – na uloženie do PNG; bez nej len do PostScriptu)*
-- hra had alebo piškvorky
-- kvíz (otázky zo súboru JSON, skóre na konci)
-- monitor systému (CPU, RAM, disk, priebežná aktualizácia) *(knižnica psutil – vyťaženie CPU a pamäte)*
 
 
-## Sentiment analýza
-
-Sprav sentiment analýzu filmov, súbor `film-reviews.csv`
 
 ## Pomocou AI nástrojov splň tieto úlohy:
 
