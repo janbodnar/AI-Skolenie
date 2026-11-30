@@ -73,6 +73,40 @@ Purpose: Evaluates response times across Critical vs. Low priority issues.
 
 
 
+## Pomocou AI nástrojov splň tieto úlohy:
+
+- [ ] Nájdi všetky slová týkajúce sa oblečenia a pridaj EN, FR a GER ekvivalenty.  
+  https://www.youtube.com/watch?v=ITs9agntW18
+- [ ] Nájdi všetky slovenské firmy, ktoré používajú Python Pandas knižnicu
+- [ ] Nájdi všetky pondelky/utorky, štvrtky/piatky, ktoré nekolidujú s slovenskými
+      alebo českými sviatkami v marci a apríli a sprav z toho graf
+- [ ] Vygeneruj audio v cudzom jakyku pre shadow speaking.
+- [ ] Nájdi spoje z Telgártu do Bratislavy najbližšiu sobotu, odchody, príchody, prestupy
+- [ ] Vytvor CV. Použi šablónu z Google worspace.
+- [ ] Spočítaj výdavky v troch receptoch:
+  - [`recept_bolonske_spagety.png`](data/recept_bolonske_spagety.png)
+  - [`recept_ovocny_kolac.png`](data/recept_ovocny_kolac.png)
+  - [`recept_zeleninove_rizoto.png`](data/recept_zeleninove_rizoto.png)
+- [ ] Vygeneruj pieseň https://huggingface.co/spaces/ACE-Step/ACE-Step
+- [ ] Vygeneruj dokument, ktorý bude hodnotiť výhody/nevýhody niečoho (vegetariánstvo,joga).  
+      Urči formát výstupu: list, tabuľka. Skopíruj a zobraz vo VS Code.  
+- [ ] Vytvor logo pre svoju fiktívnu firmu.
+- [ ] Napíš na papier voľnou rukou výdavky a spočítaj ich pomocou AI nástroja.
+- [ ] Prelož prvú stranu knihy *Jane Eyre*.
+- [ ] Zosumarizuj knihu [*Neprebudený*](data/neprebudeny.pdf) a  
+      [*Rysavá Jalovica*](data/rysava-jalovica.pdf). Sumár skopíruj a ulož  
+      do priečinka vo VS Code.
+- [ ] Nájdi všetky nepočítateľné podstatné mená v
+   Dr. Jekyll and Mr. Hyde by Robert Louis Stevenson
+   https://www.gutenberg.org/ebooks/43
+
+- [ ] Vytvor Deep Research report, ktorý sa zameria na daňovo-právne zmeny živnostníkov za posledných 5 rokov.
+- [ ] Vytvor nový stĺpec male/female pre CSV dáta  
+      ([`users.csv`](data/users.csv)).
+- [ ] Nájdi a prelož dôležité nemecké slová z videa *Warum dein sicherer Ort dich festhält* (Copilot vs Gemini).
+  https://www.youtube.com/watch?v=DyOTl5iDGvU
+
+
 ## Eshop 
 
 Prompts for [`eshop_sales_2025.csv`](data/eshop_sales_2025.csv)
@@ -110,46 +144,6 @@ Prompts for [`eshop_sales_2025.csv`](data/eshop_sales_2025.csv)
 - "Can this data tell me *why* sales went up in December?" *(Shows the difference between correlation and causation.)*
 - "What questions *can't* this data answer?"
 - "Predict sales for January 2026. How confident are you?"
-
-
-
-
-
-
-## Pomocou AI nástrojov splň tieto úlohy:
-
-- [ ] Nájdi všetky slová týkajúce sa oblečenia a pridaj EN, FR a GER ekvivalenty.  
-  https://www.youtube.com/watch?v=ITs9agntW18
-- [ ] Nájdi všetky slovenské firmy, ktoré používajú Python Pandas knižnicu
-- [ ] Nájdi všetky pondelky/utorky, štvrtky/piatky, ktoré nekolidujú s slovenskými
-      alebo českými sviatkami v marci a apríli a sprav z toho graf
-- [ ] Vygeneruj audio v cudzom jakyku pre shadow speaking.
-- [ ] Nájdi spoje z Telgártu do Bratislavy najbližšiu sobotu, odchody, príchody, prestupy
-- [ ] Vytvor CV. Použi šablónu z Google worspace.
-- [ ] Spočítaj výdavky v troch receptoch:
-  - [`recept_bolonske_spagety.png`](data/recept_bolonske_spagety.png)
-  - [`recept_ovocny_kolac.png`](data/recept_ovocny_kolac.png)
-  - [`recept_zeleninove_rizoto.png`](data/recept_zeleninove_rizoto.png)
-- [ ] Vygeneruj pieseň https://huggingface.co/spaces/ACE-Step/ACE-Step
-- [ ] Vygeneruj dokument, ktorý bude hodnotiť výhody/nevýhody niečoho (vegetariánstvo,joga).  
-      Urči formát výstupu: list, tabuľka. Skopíruj a zobraz vo VS Code.  
-- [ ] Vytvor logo pre svoju fiktívnu firmu.
-- [ ] Napíš na papier voľnou rukou výdavky a spočítaj ich pomocou AI nástroja.
-- [ ] Prelož prvú stranu knihy *Jane Eyre*.
-- [ ] Zosumarizuj knihu [*Neprebudený*](data/neprebudeny.pdf) a  
-      [*Rysavá Jalovica*](data/rysava-jalovica.pdf). Sumár skopíruj a ulož  
-      do priečinka vo VS Code.
-- [ ] Nájdi všetky nepočítateľné podstatné mená v
-   Dr. Jekyll and Mr. Hyde by Robert Louis Stevenson
-   https://www.gutenberg.org/ebooks/43
-
-- [ ] Vytvor Deep Research report, ktorý sa zameria na daňovo-právne zmeny živnostníkov za posledných 5 rokov.
-- [ ] Vytvor nový stĺpec male/female pre CSV dáta  
-      ([`users.csv`](data/users.csv)).
-- [ ] Nájdi a prelož dôležité nemecké slová z videa *Warum dein sicherer Ort dich festhält* (Copilot vs Gemini).
-  https://www.youtube.com/watch?v=DyOTl5iDGvU
-
-
 
 
 ## Právna analýza
