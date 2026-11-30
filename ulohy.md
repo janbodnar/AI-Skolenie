@@ -4,22 +4,23 @@ Praktické úlohy
 
 ## Obrazky
 
-`obrazky.zip`
+[`obrazky.zip`](data/obrazky.zip)
 
 1. Vytvor čiernobiele kópie. 
 2. Vytvor zmenšené kópie.
 
 ## Firma
 
-Vyrieš úlohy z fiktívnej firmy v `kurz-data-firma.zip`  
+Vyrieš úlohy z fiktívnej firmy v [`kurz-data-firma.zip`](data/kurz-data-firma.zip)  
 
 ## Sentiment analýza
 
-Sprav sentiment analýzu filmov, súbor `film-reviews.csv`
+Sprav sentiment analýzu filmov, súbor [`film-reviews.csv`](data/film-reviews.csv)
 
 ## Extrakcia dát
 
-- [ ] Zo životopisov (zivotopisy.zip) vytiahni meno, poslednú pozíciu a tri kľúčové zručnosti.
+- [ ] Zo životopisov ([`zivotopisy.zip`](data/zivotopisy.zip)) vytiahni meno,  
+      poslednú pozíciu a tri kľúčové zručnosti.
 
 ## No-code 
 
@@ -54,7 +55,7 @@ Vytvor aplikácia v jazyku Python a knižnici tkinter
 
 ## Facility data
 
-`facility.xlsx`
+[`facilities.xlsx`](data/facilities.xlsx)
 
 - Total Spend by Category (Bar / Column Chart)  
 Purpose: Shows where most of the facility budget is going (HVAC usually tops this).  
@@ -74,7 +75,7 @@ Purpose: Evaluates response times across Critical vs. Low priority issues.
 
 ## Eshop 
 
-Prompts for `eshop_sales_2025.csv`
+Prompts for [`eshop_sales_2025.csv`](data/eshop_sales_2025.csv)
 
 **Simple questions**
 - "Which product category earns the most money? And which sells the most orders?" *(The two answers differ: Books lead in orders, Electronics in revenue.)*
@@ -125,21 +126,26 @@ Prompts for `eshop_sales_2025.csv`
 - [ ] Vygeneruj audio v cudzom jakyku pre shadow speaking.
 - [ ] Nájdi spoje z Telgártu do Bratislavy najbližšiu sobotu, odchody, príchody, prestupy
 - [ ] Vytvor CV. Použi šablónu z Google worspace.
-- [ ] Spočítaj výdavky v troch receptoch.
+- [ ] Spočítaj výdavky v troch receptoch:
+  - [`recept_bolonske_spagety.png`](data/recept_bolonske_spagety.png)
+  - [`recept_ovocny_kolac.png`](data/recept_ovocny_kolac.png)
+  - [`recept_zeleninove_rizoto.png`](data/recept_zeleninove_rizoto.png)
 - [ ] Vygeneruj pieseň https://huggingface.co/spaces/ACE-Step/ACE-Step
 - [ ] Vygeneruj dokument, ktorý bude hodnotiť výhody/nevýhody niečoho (vegetariánstvo,joga).  
       Urči formát výstupu: list, tabuľka. Skopíruj a zobraz vo VS Code.  
 - [ ] Vytvor logo pre svoju fiktívnu firmu.
 - [ ] Napíš na papier voľnou rukou výdavky a spočítaj ich pomocou AI nástroja.
 - [ ] Prelož prvú stranu knihy *Jane Eyre*.
-- [ ] Zosumarizuj knihu *Neprebudený* a *Rysavá Jalovica*. Sumár skopíruj a ulož do priečinka
-      vo VS Code. 
+- [ ] Zosumarizuj knihu [*Neprebudený*](data/neprebudeny.pdf) a  
+      [*Rysavá Jalovica*](data/rysava-jalovica.pdf). Sumár skopíruj a ulož  
+      do priečinka vo VS Code.
 - [ ] Nájdi všetky nepočítateľné podstatné mená v
    Dr. Jekyll and Mr. Hyde by Robert Louis Stevenson
    https://www.gutenberg.org/ebooks/43
 
 - [ ] Vytvor Deep Research report, ktorý sa zameria na daňovo-právne zmeny živnostníkov za posledných 5 rokov.
-- [ ] Vytvor nový stĺpec pre CSV dáta (users.csv) male/female.
+- [ ] Vytvor nový stĺpec male/female pre CSV dáta  
+      ([`users.csv`](data/users.csv)).
 - [ ] Nájdi a prelož dôležité nemecké slová z videa *Warum dein sicherer Ort dich festhält* (Copilot vs Gemini).
   https://www.youtube.com/watch?v=DyOTl5iDGvU
 
