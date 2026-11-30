@@ -9,10 +9,6 @@ Praktické úlohy
 1. Vytvor čiernobiele kópie. 
 2. Vytvor zmenšené kópie.
 
-## Firma
-
-Vyrieš úlohy z fiktívnej firmy v [`kurz-data-firma.zip`](data/kurz-data-firma.zip)  
-
 ## Sentiment analýza
 
 Sprav sentiment analýzu filmov, súbor [`film-reviews.csv`](data/film-reviews.csv)
@@ -21,6 +17,11 @@ Sprav sentiment analýzu filmov, súbor [`film-reviews.csv`](data/film-reviews.c
 
 - [ ] Zo životopisov ([`zivotopisy.zip`](data/zivotopisy.zip)) vytiahni meno,  
       poslednú pozíciu a tri kľúčové zručnosti.
+
+## Firma
+
+Vyrieš úlohy z fiktívnej firmy v [`kurz-data-firma.zip`](data/kurz-data-firma.zip)  
+
 
 ## No-code 
 
