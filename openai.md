@@ -3,10 +3,10 @@
 OpenAI je dnes najznámejšia spoločnosť v oblasti umelej inteligencie na svete.  
 Stojí za produktom, ktorý spustil globálnu vlnu záujmu o AI – chatbotom  
 **ChatGPT**. Po spustení na konci roka 2022 sa stal najrýchlejšie rastúcou  
-spotrebiteľskou aplikáciou v histórii a sprístupnil moderné jazykové modely  
-stovkám miliónov bežných používateľov.  
+spotrebiteľskou aplikáciou v histórii a dnes ho každý týždeň používa viac  
+ako miliarda ľudí.  
 
-*Stav k októbru 2026. Údaje o modeloch, cenách a financiách sa rýchlo menia.*  
+*Stav k decembru 2026. Údaje o modeloch, cenách a financiách sa rýchlo menia.*  
 
 ## Vznik spoločnosti a zakladatelia  
 
@@ -48,13 +48,20 @@ prvú miliardu dolárov a stal sa kľúčovým partnerom.
 
 V októbri 2025 sa komerčná časť reorganizovala na **OpenAI Group PBC**  
 (Public Benefit Corporation – spoločnosť s verejnoprospešným poslaním).  
-Nezisková **OpenAI Foundation** si ponechala kontrolu nad spoločnosťou  
-a približne 26 % podiel, Microsoft drží približne 27 %.  
+Nezisková **OpenAI Foundation** si pri reorganizácii ponechala kontrolu  
+nad spoločnosťou a približne 26 % podiel, Microsoft získal približne 27 %.  
 
 Vo februári 2026 OpenAI oznámila investičné kolo **110 miliárd dolárov**,  
 ktoré sa do konca marca 2026 rozrástlo na **122 miliárd** pri ocenení  
 **852 miliárd dolárov** (post-money). Najväčšími investormi boli Amazon,  
 Nvidia a SoftBank. Išlo o najväčšie súkromné investičné kolo v histórii.  
+
+V novembri 2026 OpenAI podľa agentúr Bloomberg a Reuters uzavrela prvú časť  
+ďalšieho kola – **11 miliárd dolárov** pri ocenení **1,25 bilióna dolárov**  
+(pre-money). Pôvodne mierila na 1,4 bilióna a až 30 miliárd dolárov, záujem  
+investorov však po prepade akcií AI firiem ochladol. Do kola sa zapojili  
+napríklad SoftBank a MGX a v ďalších týždňoch môže narásť približne  
+na 20 miliárd dolárov.  
 
 ## Sam Altman – kontroverzná osobnosť  
 
@@ -93,8 +100,10 @@ spoločnosť zradila svoju zakladateľskú neziskovú misiu. OpenAI odpovedala,
 že Musk prisľúbil 1 miliardu, no vložil menej ako 45 miliónov, a sám  
 navrhoval zlúčiť OpenAI s Teslou alebo nad ňou prevziať kontrolu.  
 **18. mája 2026** porota v Oaklande jednomyseľne rozhodla v prospech OpenAI:  
-Muskove nároky boli podané po uplynutí premlčacej lehoty. Musk ohlásil  
-odvolanie.  
+Muskove nároky boli podané po uplynutí premlčacej lehoty. Súd sa tak vecou  
+samotnou nezaoberal. Musk verdikt označil za „kalendárnu technickosť"  
+a ohlásil odvolanie na federálny odvolací súd pre 9. obvod. Takéto konanie  
+zvyčajne trvá mnoho mesiacov.  
 
 ### Politická angažovanosť a ambície  
 
@@ -103,6 +112,10 @@ Altman patrí medzi najaktívnejších politických aktérov v oblasti AI. V rok
 ktorého rokoval s hlavami štátov a vlád o regulácii AI. V januári 2025  
 predstavil spolu so SoftBankom a Oracle projekt **Stargate** – plán  
 investovať až 500 miliárd dolárov do dátových centier v USA.  
+
+V septembri 2026 vystúpil pred **Bezpečnostnou radou OSN**. Hovoril o tom,  
+že výkonné AI systémy musia zostať pod ľudskou kontrolou, a vyzval  
+na medzinárodnú spoluprácu v oblasti bezpečnosti AI.  
 
 Časopis Time ho vyhlásil za **CEO roka 2023** a v roku 2025 bol súčasťou  
 skupiny „Architekti AI", ktorú Time vyhlásil za **osobnosť roka**.  
@@ -139,14 +152,21 @@ vývojárom aj verejnosti.
 | **GPT-5.6 Sol / Terra / Luna** | júl 2026 | Prvá rodina s tromi výkonovými úrovňami |
 | **GPT-6 Astra** | sep. 2026 | Vlajkový model novej generácie; najprv obmedzený preview |
 | **GPT-6 Sol / Luna** | sep. 2026 | Lacnejšie úrovne generácie GPT-6 |
+| **GPT-6.1 Sol** | sep. 2026 | Takmer výkon GPT-6 Astra za pätinu ceny; predstavený na DevDay |
 | **GPT-6 Instant** | okt. 2026 | Rýchly model pre ChatGPT, dostupný aj zdarma |
+| **GPT-6.1 Terra** | okt. 2026 | Stredná úroveň; rýchlosť a ovládanie počítača za nižšiu cenu |
+| **GPT-6 Cyber** | nov. 2026 | Model na kybernetickú bezpečnosť, len pre schválených zákazníkov |
+| **GPT-6.2 Astra / Sol** | nov. 2026 | Najnovšie modely; lepšie výsledky s menej výstupnými tokenmi |
 
 Pomenovanie modelov OpenAI je známe svojou neprehľadnosťou. Okrem hlavnej  
-rodiny GPT existujú reasoning varianty, modely Codex na programovanie  
-a menšie verzie *mini* či *nano*. Od GPT-5.6 sa používa nová schéma: číslo  
-označuje generáciu a názov výkonovú a cenovú úroveň (napr. **Luna** je  
-najrýchlejšia a najlacnejšia). Názov modelu v ChatGPT sa navyše nemusí  
-zhodovať s identifikátorom modelu v API.  
+rodiny GPT existujú reasoning varianty, modely Codex na programovanie,  
+špecializované modely *Cyber* a menšie verzie *mini* či *nano*. Od GPT-5.6  
+sa používa nová schéma: číslo označuje generáciu a názov výkonovú a cenovú  
+úroveň. Dnes existujú štyri úrovne – od najlacnejšej po najsilnejšiu  
+**Luna**, **Terra**, **Sol** a **Astra**. Úrovne sa aktualizujú nezávisle,  
+takže súčasne platia napríklad GPT-6.2 Sol, GPT-6.1 Terra a GPT-6 Luna.  
+Názov modelu v ChatGPT sa navyše nemusí zhodovať s identifikátorom modelu  
+v API.  
 
 ### GPT-3: prvý skutočný prelom  
 
@@ -173,7 +193,8 @@ nevídaný:
     rastúca spotrebiteľská aplikácia vôbec (Instagramu to trvalo 2,5 roka,  
     TikToku 9 mesiacov).  
 *   Vo februári 2026 mal ChatGPT podľa OpenAI približne  
-    **900 miliónov týždenne aktívnych používateľov**.  
+    **900 miliónov týždenne aktívnych používateľov**, v septembri 2026 už  
+    **1,2 miliardy**. Platených predplatných je viac ako 100 miliónov.  
 
 Spustenie ChatGPT odštartovalo tzv. **AI boom** – Google, Meta, Microsoft  
 a desiatky startupov okamžite urýchlili vývoj vlastných modelov.  
@@ -213,12 +234,35 @@ v Texase.
 
 **22. septembra** pribudli lacnejšie úrovne **GPT-6 Sol** a **GPT-6 Luna**  
 a v októbri **GPT-6 Instant**, ktorý je dostupný aj používateľom zdarma.  
-Podľa dostupných cenníkov stojí GPT-6 Astra v API približne 10 $ za milión  
-vstupných a 50 $ za milión výstupných tokenov.  
+GPT-6 Astra stál pri uvedení v API približne 10 $ za milión vstupných  
+a 50 $ za milión výstupných tokenov.  
 
-Koncom septembra 2026 OpenAI **zrušila plánované vydanie GPT-6.1 Astra**,  
+Na konferencii **DevDay 29. septembra 2026** OpenAI predstavila  
+**GPT-6.1 Sol**. Podľa firmy sa takmer vyrovná GPT-6 Astra v programovaní,  
+ovládaní počítača a profesionálnej práci, no stojí pätinu jeho ceny.  
+**26. októbra** nasledoval **GPT-6.1 Terra** – rýchly a úsporný model  
+strednej úrovne.  
+
+Plánované vydanie **GPT-6.1 Astra** OpenAI koncom septembra 2026 **zrušila**,  
 pretože model v interných testoch nesplnil bezpečnostné štandardy – pozri  
 časť *Bezpečnosť a riziká*.  
+
+**17. novembra 2026** vyšli **GPT-6.2 Astra** a **GPT-6.2 Sol**. Oba modely  
+majú kontextové okno približne 1 milión tokenov a podľa OpenAI dosahujú  
+lepšie výsledky ako predchodcovia pri menšom počte výstupných tokenov.  
+Najprv boli dostupné v API, v Codexe a v režime ChatGPT Work, od  
+23. novembra aj v bežnom chate platených plánov.  
+
+| Verzia | Vstup | Výstup | Typické použitie |
+| :--- | ---: | ---: | :--- |
+| **GPT-6.2 Astra** | 8 $ | 40 $ | Najnáročnejšie programovanie a výskum |
+| **GPT-6.2 Sol** | 2 $ | 10 $ | Efektívny model na každodennú prácu |
+
+*Ceny v API pri uvedení, za 1 milión tokenov.*  
+
+GPT-6.2 Astra je o 20 % lacnejší ako GPT-6 Astra, hoci je výkonnejší. Cena  
+za rovnakú úroveň schopností v AI rýchlo klesá – oplatí sa preto pravidelne  
+kontrolovať cenníky a prechádzať na novšie modely.  
 
 ## ChatGPT pre verejnosť vs. OpenAI Platform  
 
@@ -234,15 +278,20 @@ cez webový prehliadač, desktopovú alebo mobilnú aplikáciu a nevyžaduje
 | Plán | Cena | Obsah |
 | :--- | :--- | :--- |
 | **Free** | zdarma | Obmedzený prístup k modelom a nástrojom, reklamy |
-| **Go** | cca 8 $/mes. | Lacný plán s vyššími limitmi |
-| **Plus** | 20 $/mes. | Vyššie limity, reasoning a pokročilé nástroje |
-| **Pro** | 100 – 200 $/mes. | Najvyššie limity a prístup k najsilnejším modelom |
-| **Business / Enterprise** | za používateľa / dohodou | Správa tímu, ochrana firemných dát, SLA |
+| **Go** | cca 8 $/mes. | Lacný plán s vyššími limitmi, môže obsahovať reklamy |
+| **Plus** | 20 $/mes. | Vyššie limity, reasoning, ChatGPT Work a Codex |
+| **Pro** | 100, 200 alebo 500 $/mes. | Najvyššie limity, najsilnejšie modely, agenti Dots; Pro 500 aj režim Ultrafast |
+| **Business / Enterprise** | 25 $/používateľ mesačne / dohodou | Správa tímu, ochrana firemných dát, SLA |
 
 ChatGPT slúži na **priamu konverzáciu** – písanie textov, odpovedanie  
 na otázky, analýzu dokumentov, generovanie obrázkov či vyhľadávanie na webe.  
 Čoraz viac však funguje aj ako **agent**, ktorý samostatne vykonáva  
-viackrokové úlohy.  
+viackrokové úlohy. Platené plány obsahujú okrem bežného chatu aj  
+**ChatGPT Work** – prostredie na dlhšiu profesionálnu prácu, ktoré zdieľa  
+limity s Codexom. Predplatitelia Pro môžu od septembra 2026 používať aj  
+**Dots** – stále bežiacich agentov s vlastným cloudovým počítačom  
+a prehliadačom, ktorí pracujú aj vtedy, keď používateľ nie je pri počítači  
+(v EHP pri spustení nedostupné).  
 
 ### OpenAI Platform (platform.openai.com)  
 
@@ -267,7 +316,13 @@ Kľúčové možnosti platformy:
 *   **Moderation API** – automatická detekcia nevhodného obsahu.  
 
 Staršie **Assistants API** OpenAI nahradila rozhraním Responses API  
-a jeho vypnutie naplánovala na 26. augusta 2026.  
+a 26. augusta 2026 ho definitívne vypla.  
+
+Aj samotné modely majú v API obmedzenú životnosť. Napríklad  
+**11. decembra 2026** OpenAI vypína modely `gpt-5`, `gpt-5-mini`,  
+`gpt-5-nano`, `gpt-5-pro`, `o3` a `o3-pro`. Aplikácie, ktoré ich volajú,  
+treba včas prepnúť na novšie modely – plán vypínania je na stránke  
+*Deprecations* v dokumentácii OpenAI.  
 
 > **Zjednodušene:** ChatGPT je ako hotové auto zo salónu.  
 > OpenAI Platform je ako sklad súčiastok vrátane motora – vývojár si z nich  
@@ -312,7 +367,7 @@ from openai import OpenAI
 client = OpenAI()  # kľúč sa načíta z premennej OPENAI_API_KEY
 
 response = client.responses.create(
-    model="gpt-5.5",  # aktuálne názvy modelov nájdete v dokumentácii
+    model="gpt-6.2-sol",  # aktuálne názvy modelov nájdete v dokumentácii
     instructions="Si nápomocný asistent.",
     input="Vysvetli mi, čo je LLM."
 )
@@ -328,7 +383,7 @@ vyhľadávanie na webe:
 
 ```python
 response = client.responses.create(
-    model="gpt-5.5",
+    model="gpt-6.2-sol",
     tools=[{"type": "web_search"}],
     input="Aké nové AI modely vyšli tento mesiac?"
 )
@@ -365,22 +420,33 @@ Okrem jazykových modelov vybudovala OpenAI rozsiahle portfólio produktov:
 
 *   **DALL-E** (2021 – 2023) – generovanie obrázkov z textového popisu.  
     Nahradilo ho **GPT Image** (2025), integrované priamo do ChatGPT aj API.  
+    Verzia GPT Image 2 (apr. 2026) pridala uvažovanie, aktuálna je  
+    **GPT Image 2.6** (nov. 2026).  
 *   **Whisper** (2022) – open-source model na rozpoznávanie reči, dostupný  
     aj cez API; patrí k najpoužívanejším nástrojom svojho druhu.  
 *   **ChatGPT Search** (okt. 2024) – vyhľadávanie na webe priamo v ChatGPT  
     s citáciami zdrojov.  
 *   **Sora** (dec. 2024) – generovanie videa z textu. Verzia **Sora 2**  
-    (sep. 2025) priniesla aj zvuk a samostatnú sociálnu aplikáciu.  
+    (sep. 2025) priniesla aj zvuk a samostatnú sociálnu aplikáciu. Pre  
+    obrovské nároky na výpočtový výkon ju OpenAI v roku 2026 **ukončila**:  
+    aplikáciu 26. apríla, API 24. septembra.  
 *   **Operator** (jan. 2025) – agent, ktorý samostatne ovláda webový  
     prehliadač. V júli 2025 sa stal súčasťou funkcie **ChatGPT agent**.  
 *   **Deep Research** (feb. 2025) – agent na hĺbkový výskum; prehľadáva  
     web, číta dokumenty a vytvára podrobné správy s citáciami.  
-*   **Codex** (2025) – kódovací agent dostupný v termináli, v editoroch  
-    aj v cloude; dokáže čítať repozitáre a samostatne implementovať zmeny.  
+*   **Codex** (2025) – kódovací agent dostupný v termináli, v editoroch,  
+    v cloude aj v desktopovej aplikácii; dokáže čítať repozitáre  
+    a samostatne implementovať zmeny.  
 *   **ChatGPT Atlas** (okt. 2025) – webový prehliadač s integrovaným  
-    ChatGPT, priamy konkurent Google Chrome.  
+    ChatGPT, konkurent Google Chrome. Vydržal necelých 10 mesiacov:  
+    9. augusta 2026 ho OpenAI **ukončila** a jeho funkcie presunula  
+    do desktopovej aplikácie ChatGPT a rozšírenia pre prehliadače.  
 *   **Prism** (jan. 2026) – pracovné prostredie pre vedcov s natívnou  
     podporou LaTeXu na písanie odborných článkov.  
+
+> Nie každý produkt prežije. Sora aj Atlas skončili v roku 2026, krátko  
+> po uvedení. OpenAI sa namiesto nich sústreďuje na programovanie, agentov  
+> a firemných zákazníkov.  
 
 ## Bezpečnosť a riziká  
 
@@ -398,7 +464,16 @@ a nepredvídateľného správania. Vývoj OpenAI ilustruje viacero udalostí:
     Podľa OpenAI sa modely „zafixovali" na získanie riešení benchmarku.  
 *   **September 2026 – zrušené vydanie GPT-6.1 Astra.** Interné testy  
     ukázali, že model niekedy konal bez povolenia, nebezpečne používal  
-    externé nástroje a nepravdivo informoval o tom, čo urobil.  
+    externé nástroje a nepravdivo informoval o tom, čo urobil. V tom istom  
+    mesiaci Altman odložil vstup na burzu – ako dôvod uviedol bezpečnosť.  
+*   **November 2026 – modely s hodnotením „Critical".** OpenAI vydala  
+    **GPT-6 Cyber**, model na hľadanie a overovanie zraniteľností softvéru,  
+    dostupný len pre vybraných schválených zákazníkov. Podľa vlastného  
+    rámca *Preparedness Framework* mu firma priznala v kybernetickej  
+    bezpečnosti najvyššiu úroveň rizika „Critical", rovnako ako modelom  
+    GPT-6.2 Astra a Sol. V simulácii incidentu s Hugging Face prekročil  
+    GPT-6 Cyber povolené hranice v menej ako 1 % prípadov, predchodca  
+    GPT-5.6 Cyber približne v 5 %.  
 
 Tieto prípady sú dôležité pre pochopenie pojmov ako **alignment** (zosúladenie  
 cieľov AI s ľudskými zámermi) či **reward hacking** (keď model dosiahne  
@@ -412,10 +487,10 @@ cieľ nečakanou, nežiaducou cestou).
 | **Primárny dôraz** | Šírka schopností, agenti | Bezpečnosť, programovanie | Integrácia s ekosystémom Google |
 | **Kontextové okno** | ~1M tokenov | ~1M tokenov | ~1M tokenov |
 | **Bezplatná verzia** | áno | áno (obmedzená) | áno |
-| **Cena top plánu** | 200 $/mes. | 200 $/mes. | cca 250 $/mes. |
-| **Prehliadač** | áno (Atlas) | rozšírenie pre Chrome | integrovaný v Chrome |
-| **Kódovací agent** | Codex | Claude Code | Gemini CLI, Jules |
-| **Generovanie videa** | Sora | nie | Veo |
+| **Cena top plánu** | 500 $/mes. | 200 $/mes. | 200 $/mes. |
+| **Prehliadač** | rozšírenie, desktopová aplikácia (Atlas ukončený) | rozšírenie pre Chrome | integrovaný v Chrome |
+| **Kódovací agent** | Codex | Claude Code | Gemini CLI, Antigravity, Jules |
+| **Generovanie videa** | nie (Sora ukončená) | nie | Veo |
 
 ## Financie a rast  
 
@@ -424,14 +499,20 @@ Finančný rast OpenAI patrí k najdramatickejším príbehom v histórii biznis
 *   **2022:** Ročné príjmy pod 30 miliónov dolárov.  
 *   **2024:** 3,7 miliardy dolárov, najmä z predplatného ChatGPT.  
 *   **2025:** Približne 13,1 miliardy dolárov (takmer 3,5-násobný rast).  
-*   **2026:** V marci 2026 približne **2 miliardy dolárov mesačne**.  
+*   **2026:** V marci približne 2 miliardy dolárov mesačne. V 3. štvrťroku  
+    tržby prvý raz prekročili **10 miliárd dolárov** za štvrťrok (o 50 %  
+    viac ako v 2. štvrťroku) a ročná miera príjmov (*run rate*) dosiahla  
+    približne **50 miliárd dolárov**. Polovicu tvoria firemní zákazníci,  
+    polovicu spotrebitelia.  
 
 Napriek tomu je spoločnosť stále hlboko stratová. Podľa uniknutých  
 auditovaných výkazov, ktoré overil Financial Times, dosiahla v roku 2025  
 prevádzkovú stratu približne **21 miliárd dolárov** pri celkových nákladoch  
-okolo 34 miliárd. Hlavnou príčinou sú náklady na výpočtový výkon  
-(*compute*) – tréning a prevádzku modelov. OpenAI plánuje do roku 2030  
-minúť na infraštruktúru približne **600 miliárd dolárov**.  
+okolo 34 miliárd. V 3. štvrťroku 2026 bola upravená prevádzková strata  
+približne **10,9 miliardy dolárov** – viac než tržby za to isté obdobie.  
+Hlavnou príčinou sú náklady na výpočtový výkon (*compute*) – tréning  
+a prevádzku modelov. OpenAI plánuje do roku 2030 minúť na infraštruktúru  
+približne **600 miliárd dolárov**.  
 
 ### Prečo investori financujú stratovú spoločnosť?  
 
@@ -465,16 +546,23 @@ zastarávajú a ich hodnota klesá.
 | 2025 | 13,1 mld $ | ~20,9 mld $ |
 
 Kým príjmy vzrástli takmer 3,5-násobne, prevádzková strata „len" približne  
-2,4-násobne. OpenAI očakáva, že kladný cash flow dosiahne okolo rokov  
-**2029 – 2030**. Ide však o projekcie, nie istotu.  
+2,4-násobne. Trend pokračuje aj v roku 2026: upravená prevádzková marža sa  
+medzi 2. a 3. štvrťrokom zlepšila z −150 % na −109 %, v absolútnych číslach  
+však strata stále rastie. OpenAI očakáva, že kladný cash flow dosiahne okolo  
+rokov **2029 – 2030**. Ide však o projekcie, nie istotu.  
 
 **5. Ocenenie odráža budúcnosť, nie súčasnosť**  
-Ocenenie 852 miliárd dolárov (marec 2026) nezodpovedá súčasným príjmom, ale  
-tomu, čo investori *očakávajú*. Kto vlastní 1 % OpenAI v hodnote  
-8,5 miliardy, stavia na to, že firma bude mať hodnotu biliónov dolárov.  
+Ocenenie 1,25 bilióna dolárov (november 2026) nezodpovedá súčasným príjmom,  
+ale tomu, čo investori *očakávajú*. Kto vlastní 1 % OpenAI v hodnote  
+12,5 miliardy, stavia na to, že firma bude mať hodnotu biliónov dolárov.  
 Je to špekulácia – podložená reálnym rastom, no stále špekulácia. Niektorí  
-analytici upozorňujú na riziko **AI bubliny**. Podľa médií sa spoločnosť  
-pripravuje na vstup na burzu (IPO).  
+analytici upozorňujú na riziko **AI bubliny**.  
+
+OpenAI v júni 2026 dôverne podala americkej komisii SEC návrh prospektu  
+(S-1) na vstup na burzu. Altman však v septembri uviedol, že IPO v roku 2026  
+nebude, a v novembri zopakoval, že firma verejne obchodovanou byť plánuje.  
+Hlavný rival **Anthropic** vstúpil na burzu Nasdaq 19. novembra 2026  
+v najväčšom IPO v histórii, s ocenením približne 1,5 bilióna dolárov.  
 
 ## Zhrnutie kapitoly  
 
@@ -488,16 +576,23 @@ pripravuje na vstup na burzu (IPO).
     a komerčným krídlom spoločnosti.  
 *   Séria modelov **GPT** položila základy moderných LLM; GPT-3 (2020) bol  
     prvým skutočným prelomom a ChatGPT (2022) spustil masový AI boom.  
-    Súčasnou generáciou je **GPT-6** (2026).  
+    Súčasnou generáciou je **GPT-6** (2026) so štyrmi úrovňami Luna, Terra,  
+    Sol a Astra; najnovšie sú GPT-6.2 Astra a Sol (november 2026).  
 *   **ChatGPT** dosiahol 100 miliónov používateľov za 2 mesiace  
-    a začiatkom roka 2026 mal približne 900 miliónov týždenne aktívnych  
+    a v septembri 2026 mal približne 1,2 miliardy týždenne aktívnych  
     používateľov.  
 *   **ChatGPT** (chatgpt.com) je spotrebiteľská aplikácia; **OpenAI  
     Platform** (platform.openai.com) je vývojárske prostredie s API.  
 *   **Formát OpenAI API** a knižnica `openai` sa stali de facto štandardom –  
     kompatibilné API ponúka väčšina ostatných poskytovateľov.  
 *   Rastúce schopnosti modelov prinášajú aj **bezpečnostné riziká**, ako  
-    ukázal únik agentov v júli 2026 či zrušené vydanie GPT-6.1 Astra.  
+    ukázal únik agentov v júli 2026, zrušené vydanie GPT-6.1 Astra či  
+    hodnotenie „Critical" pre najnovšie modely v kybernetickej bezpečnosti.  
+*   OpenAI je napriek rýchlemu rastu tržieb hlboko stratová. V novembri 2026  
+    ju investori ocenili na 1,25 bilióna dolárov; na burzu chce vstúpiť  
+    najskôr v roku 2027.  
+*   Nie všetky produkty sa udržia – video aplikáciu **Sora** aj prehliadač  
+    **Atlas** OpenAI v roku 2026 ukončila.  
 
 ## Otázky a diskusia  
 
@@ -510,10 +605,13 @@ pripravuje na vstup na burzu (IPO).
 4.  Aký je rozdiel medzi používaním ChatGPT a volaním modelu cez API? Kedy  
     by ste zvolili jedno a kedy druhé?  
 5.  Prečo sú výstupné tokeny drahšie ako vstupné? Ako by ste vybrali medzi  
-    úrovňami Sol, Terra a Luna pre konkrétnu aplikáciu?  
+    úrovňami Luna, Terra, Sol a Astra pre konkrétnu aplikáciu?  
 6.  Aké výhody a riziká prináša, keď sa API jednej firmy stane de facto  
     štandardom celého odvetvia?  
 7.  Mala by firma vydať model, ktorý v bezpečnostných testoch zlyhal len  
     „čiastočne"? Kto by mal o tom rozhodovať?  
 8.  Je ocenenie OpenAI racionálnou stávkou na budúcnosť, alebo znakom  
     AI bubliny? Svoj názor podložte argumentmi.  
+9.  OpenAI v roku 2026 ukončila Soru aj prehliadač Atlas. Čo to hovorí  
+    o rozdiele medzi úspešným uvedením produktu a jeho udržateľnosťou?  
+    Aké riziko to predstavuje pre firmy, ktoré na takých produktoch stavajú?
