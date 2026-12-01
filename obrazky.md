@@ -246,6 +246,89 @@ zadajú v Gemini aj v ChatGPT a zhodnotia, ktorý model lepšie zachoval
 originál. Pri pokročilejších študentoch môžu úlohu zopakovať v Pythone  
 (pozri koniec kapitoly).  
 
+## LTC syntax
+
+The `[L][T][C]` letters stand for different things depending on the tool: **Lighting / Tone / Camera** for images and video,  
+and **Length / Tone / Context** for text models. Here's a demonstration prompt for each kind of tool, plus a reusable template. 
+
+---
+
+### 1. Image generation (Midjourney, Flux, DALL·E, GPT Image)
+
+```
+Subject: a vintage film camera resting on a wooden café table, steam rising from an espresso cup beside it
+
+[L] Lighting: blue-hour twilight through a large window, soft cool ambient light, warm glow from a pendant lamp above the table, gentle rim light on the camera's metal edges
+[T] Tone: calm, nostalgic, cinematic; muted teal and amber palette, slight film grain
+[C] Camera: 50mm lens, eye level, shallow depth of field (f/1.8), camera in sharp focus, background softly blurred with bokeh from street lights
+```
+
+The labels only help you keep things organized. The model reads the descriptive words, so writing out  
+"Lighting:", "Tone:" and "Camera:" in full makes the prompt clearer than bare letters.
+
+### 2. Image editing (Nano Banana, Flux Kontext, GPT Image)
+
+```
+Edit this image. Keep the composition, objects, people and camera angle exactly the same.
+
+[L] Lighting: change daytime to twilight at blue hour — no direct sun, soft cool ambient light, warm glowing street lamps and windows
+[T] Tone: quiet, moody evening atmosphere; deep blue sky fading to orange at the horizon
+[C] Camera: unchanged — same framing, focal length and perspective
+```
+
+Putting "unchanged" in a slot is useful in edits. It reminds the model which parts it shouldn't touch.
+
+
+### 3. Video (LTX, Runway, Veo, Kling)
+
+Video models work better with prose than with tag stacks. Use `[L][T][C]` as a checklist while writing, then turn it  
+into one paragraph in the present tense:
+
+```
+A vintage film camera sits on a wooden café table as blue-hour twilight fills the window behind it. Warm light from a pendant lamp catches the metal edges while street lamps flicker on outside. The mood is calm and nostalgic, with muted teal and amber tones. The camera slowly dollies in from a medium shot to a close-up, shallow depth of field keeping the lens sharp as the background melts into soft bokeh.
+```
+
+
+### 4. Text models (Claude, ChatGPT, Gemini)
+
+Here the same letters mean **Length / Tone / Context**:
+
+```
+[Length: 120 words]
+[Tone: confident, friendly, not salesy]
+[Context: cold email to the CEO of a mid-sized Slovak software company, introducing an 8-day hands-on AI training course for non-technical staff; goal is a 20-minute intro call]
+
+Write the email with a subject line.
+```
+
+The same prompt with XML tags, which Claude and OpenAI recommend in their prompting guides:
+
+```xml
+<length>120 words</length>
+<tone>confident, friendly, not salesy</tone>
+<context>Cold email to the CEO of a mid-sized Slovak software company, introducing an 8-day hands-on AI training course for non-technical staff. Goal: book a 20-minute intro call.</context>
+<task>Write the email with a subject line.</task>
+```
+
+---
+
+### 5. Reusable template (for LangChain, PromptLayer or your own scripts)
+
+```
+Subject: {{SUBJECT}}
+
+[L] Lighting: {{LIGHTING}}
+[T] Tone: {{TONE}}
+[C] Camera: {{CAMERA}}
+
+Keep everything not described above unchanged.
+```
+
+Your script or tool fills in the `{{...}}` variables before sending the prompt.
+
+**Stable Diffusion (A1111 / ComfyUI):** don't use this bracket syntax there. Square brackets like `[twilight]` *lower* a word's weight in Stable Diffusion, so drop the brackets and write `Lighting: ... Tone: ... Camera: ...` as plain text.
+
+
 ## Etika, právo a bezpečnosť  
 
 *   **Označovanie AI obsahu:** Google vkladá do obrázkov vodoznak  
