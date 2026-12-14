@@ -4,7 +4,7 @@
 
 Prehľad najpoužívanejších skratiek pre Windows so slovenským rozložením QWERTZ, vrátane písania špeciálnych znakov cez AltGr.  
 
-```
+```python
 def hello():  
     print("World")  
 ```
