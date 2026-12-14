@@ -2,6 +2,45 @@
 
 Praktické úlohy
 
+## Krajiny EU
+
+# Krajiny EÚ – základné údaje
+
+Počet obyvateľov a HDP sú približné hodnoty (nominálny HDP, 2024).
+
+| Krajina | Hlavné mesto | Počet obyvateľov | HDP (mld. USD) |
+|---|---|---:|---:|
+| Rakúsko | Viedeň | 9 100 000 | 535 |
+| Belgicko | Brusel | 11 800 000 | 655 |
+| Bulharsko | Sofia | 6 400 000 | 107 |
+| Chorvátsko | Záhreb | 3 900 000 | 88 |
+| Cyprus | Nikózia | 1 300 000 | 34 |
+| Česko | Praha | 10 900 000 | 342 |
+| Dánsko | Kodaň | 6 000 000 | 420 |
+| Estónsko | Tallinn | 1 400 000 | 43 |
+| Fínsko | Helsinki | 5 600 000 | 300 |
+| Francúzsko | Paríž | 68 400 000 | 3 160 |
+| Nemecko | Berlín | 83 500 000 | 4 700 |
+| Grécko | Atény | 10 400 000 | 250 |
+| Maďarsko | Budapešť | 9 600 000 | 225 |
+| Írsko | Dublin | 5 300 000 | 560 |
+| Taliansko | Rím | 58 900 000 | 2 370 |
+| Lotyšsko | Riga | 1 900 000 | 45 |
+| Litva | Vilnius | 2 900 000 | 82 |
+| Luxembursko | Luxemburg | 670 000 | 90 |
+| Malta | Valletta | 550 000 | 21 |
+| Holandsko | Amsterdam | 17 900 000 | 1 150 |
+| Poľsko | Varšava | 36 600 000 | 860 |
+| Portugalsko | Lisabon | 10 600 000 | 300 |
+| Rumunsko | Bukurešť | 19 000 000 | 380 |
+| Slovensko | Bratislava | 5 400 000 | 140 |
+| Slovinsko | Ľubľana | 2 100 000 | 72 |
+| Španielsko | Madrid | 48 600 000 | 1 730 |
+| Švédsko | Štokholm | 10 600 000 | 620 |
+
+
+
+
 ## Obrazky
 
 [`obrazky.zip`](data/obrazky.zip)
