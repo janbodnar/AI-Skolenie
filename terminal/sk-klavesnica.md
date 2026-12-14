@@ -4,6 +4,12 @@
 
 Prehľad najpoužívanejších skratiek pre Windows so slovenským rozložením QWERTZ, vrátane písania špeciálnych znakov cez AltGr.  
 
+```
+def hello():  
+    print("World")  
+```
+
+
 ## Ako funguje slovenská klávesnica
 
 - **Rozloženie QWERTZ:** písmená Y a Z sú oproti anglickej klávesnici vymenené.
